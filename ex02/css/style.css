@@ -1,61 +1,60 @@
-:root {
-  --bg-khung: #FFFDE7;
-  --vien-khung: #9E9E9E;
-  --mau-do: #D40000;
-  --nen-tieu-de: #FFD9E6;
-  --mau-xanh: #0033CC;
-}
-
 * {
   box-sizing: border-box;
-  margin: 0;
-  padding: 0;
 }
 
 body {
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background-color: #ffffff;
+  margin: 0;
+  padding: 24px 16px;
+  background-color: #eeeeee;
   font-family: "Times New Roman", Times, serif;
 }
 
-.khung-tho {
-  width: 640px;
-  max-width: 100%;
-  background-color: var(--bg-khung);
-  border: 1px solid var(--vien-khung);
-  padding: 24px;
-  text-align: center;
+/* Khung quảng cáo */
+.banner {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 28px 36px;
+  color: #ffffff;
+  background: linear-gradient(160deg, #C9A227, #A8861B);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  display: flow-root; /* giữ khung ôm trọn ảnh float */
 }
 
+/* Tiêu đề trích dẫn */
 h1 {
-  color: var(--mau-do);
-  background-color: var(--nen-tieu-de);
+  margin: 0 0 18px;
   font-size: 26px;
-  font-weight: bold;
-  padding: 6px 0;
-  margin: 0 0 20px;
+  color: #ffffff;
+  text-align: center;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
 }
 
+/* Đoạn văn căn đều hai lề */
 p {
-  font-style: italic;
+  margin: 0 0 14px;
   line-height: 1.7;
+  text-align: justify;
 }
 
-.kho-xanh {
-  color: var(--mau-xanh);
+/* Ảnh Trường Thành nổi bên phải */
+.anh-noi {
+  float: right;
+  width: 260px;
+  margin: 0 0 14px 18px;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  border-radius: 4px;
 }
 
-.kho-do {
-  color: var(--mau-do);
-}
+/* Màn hình nhỏ: ảnh không nổi nữa, chiếm cả chiều ngang */
+@media (max-width: 600px) {
+  .banner {
+    padding: 20px;
+  }
 
-hr {
-  border: none;
-  height: 1px;
-  background-color: var(--mau-xanh);
-  width: 55%;
-  margin: 14px auto;
+  .anh-noi {
+    float: none;
+    display: block;
+    width: 100%;
+    margin: 0 0 16px;
+  }
 }
