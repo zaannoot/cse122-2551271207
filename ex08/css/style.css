@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background-color: #E9EEF7;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+}
+
+
+.trang {
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+header {
+  padding: 18px 24px;
+  border-bottom: 3px solid #1668C1;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #1668C1;
+}
+
+
+.bo-cuc {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+}
+
+
+nav {
+  padding: 16px 16px;
+  background-color: #F7F9FC;
+  border-right: 1px solid #E3E8F0;
+}
+
+.nhan-menu {
+  margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #888888;
+}
+
+nav a {
+  display: block;
+  padding: 5px 0;
+  font-size: 14px;
+  color: #1668C1;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+main {
+  padding: 24px 24px;
+}
+
+section {
+  margin-bottom: 20px;
+}
+
+
+h2 {
+  margin: 0 0 6px;
+  padding: 8px 12px;
+  background-color: #1668C1;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: normal;
+  border-radius: 3px;
+}
+
+
+.bai {
+  display: grid;
+  grid-template-columns: 1fr 140px;
+  gap: 16px;
+  align-items: start;
+  padding: 14px 0;
+  border-bottom: 1px dashed #DCE4F0;
+}
+
+h3 {
+  margin: 0 0 4px;
+  font-size: 14px;
+  color: #1668C1;
+}
+
+.bai p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.bai img {
+  width: 140px;
+  display: block;
+}
+
+
+.ve-dau {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  text-align: right;
+  color: #1668C1;
+  text-decoration: none;
+}
+
+.ve-dau:hover {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 700px) {
+  .bo-cuc {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    border-right: none;
+    border-bottom: 1px solid #E3E8F0;
+  }
+
+  .bai {
+    grid-template-columns: 1fr 100px;
+  }
+
+  .bai img {
+    width: 100px;
+  }
+}
