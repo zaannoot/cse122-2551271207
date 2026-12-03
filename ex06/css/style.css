@@ -2,7 +2,6 @@
   box-sizing: border-box;
 }
 
-/* Nền trang & tiêu đề */
 body {
   margin: 0;
   padding: 24px 16px;
@@ -17,7 +16,7 @@ h1 {
   text-align: center;
 }
 
-/* Bố cục 2 cột: ảnh 220px | bảng chiếm phần còn lại */
+
 .bo-cuc {
   display: grid;
   grid-template-columns: 220px 1fr;
@@ -31,7 +30,7 @@ h1 {
   width: 100%;
 }
 
-/* Bảng dữ liệu */
+
 table {
   width: 100%;
   background-color: #FFFFFF;
@@ -39,7 +38,7 @@ table {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
 
-/* Hàng tiêu đề bảng */
+
 thead th {
   padding: 9px 12px;
   background-color: #E65100;
@@ -48,26 +47,25 @@ thead th {
   text-align: left;
 }
 
-/* Ô dữ liệu */
 td {
   padding: 9px 12px;
   border-bottom: 1px solid #E0D6C2;
 }
 
-/* Cột STT rộng 60px, căn giữa (cả ô tiêu đề lẫn ô dữ liệu) */
+
 th:first-child,
 td:first-child {
   width: 60px;
   text-align: center;
 }
 
-/* Cột Tên món ăn căn trái */
+
 th:last-child,
 td:last-child {
   text-align: left;
 }
 
-/* Dòng lẻ nền trắng, dòng chẵn nền kem nhạt */
+
 tbody tr:nth-child(odd) {
   background-color: #FFFFFF;
 }
@@ -76,7 +74,7 @@ tbody tr:nth-child(even) {
   background-color: #FDF8EF;
 }
 
-/* Màn hình nhỏ: xếp thành 1 cột */
+
 @media (max-width: 600px) {
   .bo-cuc {
     grid-template-columns: 1fr;
