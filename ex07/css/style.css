@@ -1,94 +1,63 @@
-* {
-  box-sizing: border-box;
-}
+    :root {
+        --do: #C8102E;
+        --hong-nhat: #FBE3E8;
+        --trang: #FFFFFF;
+        --xam:#D3D3D3
+    }
 
-body {
-  margin: 0;
-  padding: 24px 16px;
-  background-color: #ECEEF3;
-  font-family: Arial, Helvetica, sans-serif;
-  color: #222222;
-}
+    .khung-km {
+        width: 860px;
+        margin: 0 auto;
+        max-width: 100%;
+        background-color: var(--trang);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    }
 
+    header {
+        background-color: var(--do);
+        color: var(--trang);
+        padding: 14px;
+        text-align: center;
+        font-size: 20px;
+        font-weight: bold;
+    }
 
-.khung-km {
-  width: 860px;
-  max-width: 100%;
-  margin: 0 auto;
-  background-color: #FFFFFF;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
-}
+    .dai-phu {
+        background-color: var(--hong-nhat);
+        color: var(--do);
+        font-weight: 700;
+        padding: 7px;
+        text-align: center;
+    }
 
+    .bo-cuc-2-cot {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        padding: 20px 24px;
+    }
 
-header {
-  padding: 14px;
-  background-color: #C8102E;
-  color: #FFFFFF;
-  font-size: 22px;
-  font-weight: bold;
-  text-align: center;
-}
+    .vach-ke {
+        border-right: 1px solid var(--xam);
+        padding-right: 10px;
+    }
 
+    .anh-dau-goi {
+        float: right;
+        width: 40%;
+        height: auto;
+        margin: 0 0 12px 16px;
+    }
 
-.dai-phu {
-  padding: 7px;
-  background-color: #FBE3E8;
-  color: #C8102E;
-  font-weight: 700;
-  text-align: center;
-}
+    ul.td-vuong {
+        list-style-type: "□ ";
+        color: var(--do);
+        font-size: 16px;
+        font-weight: bold;
+    }
 
+    ul.td-tron {
+        list-style-type: disc;
+        line-height: 1.5;
+    }
 
-.than {
-  display: grid;
-  grid-template-columns: 1fr 1px 1fr;
-  gap: 0;
-}
-
-.cot {
-  padding: 20px 24px;
-}
-
-.cot-trai {
-  display: flow-root; 
-}
-
-.vach-ke {
-  background-color: #E0D6D8;
-}
-
-
-h2 {
-  margin: 0 0 8px;
-  font-size: 16px;
-  color: #C8102E;
-}
-h2::before {
-  content: "\25A1\00a0";
-}
-
-
-ul {
-  margin: 0 0 18px;
-  padding-left: 20px;
-  line-height: 1.6;
-  font-size: 14px;
-}
-
-
-.anh-sp {
-  float: right;
-  width: 190px;
-  margin: 0 0 12px 14px;
-}
-
-
-@media (max-width: 640px) {
-  .than {
-    grid-template-columns: 1fr;
-  }
-
-  .vach-ke {
-    height: 1px;
-  }
-}
