@@ -1,7 +1,20 @@
 :root {
-    --xanh-dam: #0b3d5c;
-    --xanh-nhat: #7ec8e3;
-    --xanh-bien: #0a5c8a;
+    --blue-dark: #0b3d5c;
+    --blue-light: #7ec8e3;
+    --blue-sea: #0a5c8a;
+    --white: #FFFFFF;
+    --card-bg: rgba(255, 255, 255, 0.95);
+    --text: #1a1a1a;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --blue-light: #06263a;
+        --blue-sea: #021522;
+        --card-bg: rgba(18, 36, 50, 0.95);
+        --text: #e6eef3;
+        --blue-dark: #7ec8e3;
+    }
 }
 
 body {
@@ -13,15 +26,16 @@ body {
     justify-content: center;
     align-items: center;
     font-family: Georgia, "Times New Roman", serif;
-    background: linear-gradient(180deg, var(--xanh-nhat), var(--xanh-bien));
+    color: var(--text);
+    background: linear-gradient(180deg, var(--blue-light), var(--blue-sea));
 }
 
-.bai-viet {
+.article {
     width: 820px;
     max-width: 100%;
     box-sizing: border-box;
     padding: 28px;
-    background: rgba(255, 255, 255, 0.95);
+    background: var(--card-bg);
     border-radius: 10px;
     box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
     display: flow-root; /* khung ôm trọn ảnh nổi */
@@ -30,46 +44,69 @@ body {
 h1 {
     margin: 0 0 18px;
     text-align: center;
-    color: var(--xanh-dam);
+    color: var(--blue-dark);
 }
 
-.sapo {
+.lead {
     margin: 0 0 18px;
     padding: 14px 18px;
-    background: var(--xanh-dam);
-    color: #FFFFFF;
+    background: var(--blue-dark);
+    color: var(--white);
     font-style: italic;
     border-radius: 6px;
 }
 
-.than-bai {
+.body-text {
     margin: 0 0 14px;
     line-height: 1.6;
     text-align: justify;
 }
 
 /* Chữ cái đầu rơi (drop cap) */
-.than-bai::first-letter {
+.body-text::first-letter {
     float: left;
     padding: 0.1rem 0.4rem 0 0;
     font-size: 3rem;
     font-weight: bold;
     line-height: 0.85;
-    color: var(--xanh-dam);
+    color: var(--blue-dark);
 }
 
-.anh-noi {
+.featured-img {
     float: right;
     width: 260px;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
     margin: 0 0 12px 18px;
     border-radius: 6px;
 }
 
+.article-footer {
+    clear: both;
+    margin-top: 8px;
+    text-align: center;
+    opacity: 0.7;
+}
+
 @media (max-width: 600px) {
-    .anh-noi {
+    body {
+        padding: 12px;
+    }
+
+    .article {
+        padding: 18px 16px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .featured-img {
         float: none;
         display: block;
         width: 100%;
-        margin: 0 0 14px;
+        max-width: 320px;
+        margin: 0 auto 14px;
     }
 }
