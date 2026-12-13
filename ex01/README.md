@@ -23,5 +23,3 @@ Mở tệp `index.html` bằng trình duyệt bất kỳ (không cần cài đ�
 ## Tác giả
 Mai Thị Quyên - msv: 2551271207
 
-## Ảnh minh họa
-![Ảnh minh họa](screenshot.png)
