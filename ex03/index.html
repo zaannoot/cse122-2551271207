@@ -1,34 +1,112 @@
-<!DOCTYPE html>
-<html lang="vi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vịnh Hạ Long</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-    <article class="bai-viet">
-        <h1>Vịnh Hạ Long – Kỳ quan thiên nhiên thế giới</h1>
+:root {
+    --blue-dark: #0b3d5c;
+    --blue-light: #7ec8e3;
+    --blue-sea: #0a5c8a;
+    --white: #FFFFFF;
+    --card-bg: rgba(255, 255, 255, 0.95);
+    --text: #1a1a1a;
+}
 
-        <p class="sapo">
-            Vịnh Hạ Long thuộc tỉnh Quảng Ninh, nổi tiếng với gần 2.000 hòn đảo
-            đá vôi lớn nhỏ, được UNESCO công nhận là Di sản thiên nhiên thế giới.
-        </p>
+@media (prefers-color-scheme: dark) {
+    :root {
+        --blue-light: #06263a;
+        --blue-sea: #021522;
+        --card-bg: rgba(18, 36, 50, 0.95);
+        --text: #e6eef3;
+        --blue-dark: #7ec8e3;
+    }
+}
 
-        <img class="anh-noi" src="images/vinh-ha-long.jpg" alt="Vịnh Hạ Long">
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--text);
+    background: linear-gradient(180deg, var(--blue-light), var(--blue-sea));
+}
 
-        <p class="than-bai">
-            Vịnh trải rộng trên vùng biển Đông Bắc, nơi những đảo đá muôn hình
-            dáng nổi trên mặt nước xanh ngọc. Du khách có thể ngủ đêm trên du
-            thuyền, chèo kayak xuyên hang, ngắm bình minh từ đảo Titop hay khám
-            phá hang Sửng Sốt huyền ảo.
-        </p>
+.article {
+    width: 820px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 28px;
+    background: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    display: flow-root; /* khung ôm trọn ảnh nổi */
+}
 
-        <p class="than-bai">
-            Hải sản Hạ Long phong phú, con người thân thiện, cảnh sắc bốn mùa
-            đều đẹp — đây là điểm đến không thể bỏ lỡ của du khách trong và
-            ngoài nước.
-        </p>
-    </article>
-</body>
-</html>
+h1 {
+    margin: 0 0 18px;
+    text-align: center;
+    color: var(--blue-dark);
+}
+
+.lead {
+    margin: 0 0 18px;
+    padding: 14px 18px;
+    background: var(--blue-dark);
+    color: var(--white);
+    font-style: italic;
+    border-radius: 6px;
+}
+
+.body-text {
+    margin: 0 0 14px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Chữ cái đầu rơi (drop cap) */
+.body-text::first-letter {
+    float: left;
+    padding: 0.1rem 0.4rem 0 0;
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 0.85;
+    color: var(--blue-dark);
+}
+
+.featured-img {
+    float: right;
+    width: 260px;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin: 0 0 12px 18px;
+    border-radius: 6px;
+}
+
+.article-footer {
+    clear: both;
+    margin-top: 8px;
+    text-align: center;
+    opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .article {
+        padding: 18px 16px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .featured-img {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto 14px;
+    }
+}
