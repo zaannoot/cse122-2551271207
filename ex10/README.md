@@ -44,7 +44,7 @@ Trang `ex10/index.html` gồm một thẻ form "Liên hệ với chúng tôi" v�
 ![Demo](ex10/images/Bai10.png)
 
 ## Cách chạy
-Không cần cài đặt. Mở `ex10/index.html` (hoặc `ex09/index.html`) bằng trình duyệt.
+Không cần cài đặt. Mở `ex10/index.html` bằng trình duyệt.
 Có thể dùng Live Server của VS Code để tải lại trang tự động.
 
 ## Quy ước commit
