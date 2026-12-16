@@ -1,0 +1,45 @@
+# cse122-2551271207
+
+Kho bài tập môn **Phát triển ứng dụng web cơ bản (CSE122)**.
+Mỗi bài là một thư mục `exNN` độc lập, gồm `index.html`, `css/style.css` và  `images/`.
+
+## Mô tả
+Các bài thực hành HTML5 và CSS3: thẻ ngữ nghĩa, Flexbox, Grid, bảng, biểu mẫu...
+Bài **ex07** là trang chương trình khuyến mãi dầu gội Double Rich:
+- dải tiêu đề kép (`header` và `.dai-phu`)
+- bố cục 2 cột có vạch kẻ dọc ở giữa bằng CSS Grid `1fr 1px 1fr`
+- ảnh sản phẩm nổi góc phải cột trái
+- màu khai báo bằng biến CSS, hỗ trợ chế độ tối
+
+## Cấu trúc thư mục
+```
+cse122-2551271207/
+├── README.md
+├── .gitignore
+└── ex07/
+    ├── index.html
+    ├── css/
+    │   └── style.css
+    └── images/
+        └── doublerich.jpg
+```
+
+## Cài đặt
+Không cần cài đặt gì thêm. Chỉ cần một trình duyệt web (Chrome, Edge, Firefox).
+
+## Cách sử dụng
+1. Tải hoặc clone kho mã: `git clone https://github.com/zaannoot/cse122-2551271207.git`
+2. Mở thư mục bài cần xem, ví dụ `ex07`.
+3. Bấm đúp `index.html` để mở bằng trình duyệt.
+
+## Công nghệ
+HTML5 ngữ nghĩa, CSS3 (Grid, biến CSS, media query, `prefers-color-scheme`).
+
+## Quy ước
+- Tên thư mục, tệp: tiếng Anh, chữ thường, nối bằng dấu gạch ngang.
+- Commit theo mẫu Conventional Commits: `feat:`, `fix:`, `style:`, `refactor:`, `docs:`.
+
+## Tác giả / Liên hệ
+- Sinh viên: Mai Thi Quyen
+- Mã sinh viên: 2551271207
+- GitHub: https://github.com/zaannoot
