@@ -1,63 +1,142 @@
+/* ===== Biến màu (sáng) ===== */
+:root {
+    --primary-color: #C8102E;      /* nền dải tiêu đề chính */
+    --on-primary: #FFFFFF;         /* chữ trên nền primary */
+    --secondary-color: #FBE3E8;    /* nền dải tiêu đề phụ */
+    --accent-text: #C8102E;        /* chữ đỏ trên nền sáng */
+    --surface-color: #FFFFFF;      /* nền khung trang */
+    --background-color: #ECEEF3;   /* nền toàn trang */
+    --text-color: #222222;
+    --divider-color: #D3D3D3;      /* vạch kẻ dọc */
+    --shadow-color: rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Chế độ tối ===== */
+@media (prefers-color-scheme: dark) {
     :root {
-        --do: #C8102E;
-        --hong-nhat: #FBE3E8;
-        --trang: #FFFFFF;
-        --xam:#D3D3D3
+        --secondary-color: #3A1620;
+        --accent-text: #FF8DA1;
+        --surface-color: #1E222A;
+        --background-color: #14161B;
+        --text-color: #E8EAEE;
+        --divider-color: #3A404B;
+        --shadow-color: rgba(0, 0, 0, 0.5);
     }
+}
 
-    .khung-km {
-        width: 860px;
-        margin: 0 auto;
-        max-width: 100%;
-        background-color: var(--trang);
-        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
-    }
+* {
+    box-sizing: border-box;
+}
 
-    header {
-        background-color: var(--do);
-        color: var(--trang);
-        padding: 14px;
-        text-align: center;
-        font-size: 20px;
-        font-weight: bold;
-    }
+body {
+    margin: 0;
+    padding: 24px 16px;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Arial, Helvetica, sans-serif;
+}
 
-    .dai-phu {
-        background-color: var(--hong-nhat);
-        color: var(--do);
-        font-weight: 700;
-        padding: 7px;
-        text-align: center;
-    }
+/* ===== Khung trang ===== */
+.khung-km {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: var(--surface-color);
+    box-shadow: 0 12px 30px var(--shadow-color);
+}
 
+.tieu-de-chinh {
+    background-color: var(--primary-color);
+    color: var(--on-primary);
+    padding: 14px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.dai-phu {
+    background-color: var(--secondary-color);
+    color: var(--accent-text);
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+}
+
+/* ===== Bố cục 2 cột: cột trái | vạch 1px | cột phải ===== */
+.bo-cuc-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 24px;
+    padding: 20px 24px;
+}
+
+.vach-ke {
+    background-color: var(--divider-color);
+}
+
+/* Cột chứa ảnh nổi (float) nên dùng flow-root để cột ôm trọn ảnh */
+.cot-trai {
+    display: flow-root;
+}
+
+.anh-dau-goi {
+    float: right;
+    width: 40%;
+    max-width: 190px;
+    height: auto;
+    margin: 0 0 12px 16px;
+}
+
+/* ===== Tiêu đề mục có ô vuông phía trước ===== */
+.td-vuong {
+    margin: 0 0 8px;
+    color: var(--accent-text);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.td-vuong::before {
+    content: "\25A1\00a0";
+}
+
+/* ===== Danh sách ===== */
+.td-tron {
+    margin: 0 0 16px;
+    padding-left: 20px;
+    list-style-type: disc;
+    line-height: 1.5;
+}
+
+/* Danh sách đánh số kiểu (1), (2) */
+.td-so {
+    margin: 0 0 16px;
+    padding-left: 0;
+    list-style: none;
+    counter-reset: so;
+    line-height: 1.5;
+}
+
+.td-so li {
+    counter-increment: so;
+    padding-left: 2.2em;
+    text-indent: -2.2em;
+    margin-bottom: 6px;
+}
+
+.td-so li::before {
+    content: "(" counter(so) ") ";
+    display: inline-block;
+    width: 2.2em;
+    text-indent: 0;
+}
+
+/* ===== Màn hình nhỏ: xếp 1 cột, vạch kẻ nằm ngang ===== */
+@media (max-width: 640px) {
     .bo-cuc-2-cot {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 24px;
-        padding: 20px 24px;
+        grid-template-columns: 1fr;
     }
 
     .vach-ke {
-        border-right: 1px solid var(--xam);
-        padding-right: 10px;
+        height: 1px;
     }
-
-    .anh-dau-goi {
-        float: right;
-        width: 40%;
-        height: auto;
-        margin: 0 0 12px 16px;
-    }
-
-    ul.td-vuong {
-        list-style-type: "□ ";
-        color: var(--do);
-        font-size: 16px;
-        font-weight: bold;
-    }
-
-    ul.td-tron {
-        list-style-type: disc;
-        line-height: 1.5;
-    }
-
+}
