@@ -1,0 +1,25 @@
+# CV Online - Nguyễn Văn An (Bài 09)
+
+## Giới thiệu
+Trang CV cá nhân một trang, bố cục 2 cột bằng CSS Grid/Flexbox, có responsive, dark mode và kiểu in ấn.
+
+## Cấu trúc thư mục
+```
+cse122-<mã sinh viên>/
+├── README.md
+├── .gitignore
+└── ex09/
+    ├── index.html
+    ├── css/
+    │   └── style.css
+    └── images/
+```
+
+## Cách chạy
+Mở tệp `ex09/index.html` bằng trình duyệt (không cần cài đặt thêm).
+
+## Tác giả
+Nguyễn Văn An — Sinh viên CNTT K67, Đại học Thủy lợi (TLU).
+
+## Ảnh chụp màn hình
+[CV](ex09/images/Bai09.png)
