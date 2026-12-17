@@ -10,9 +10,9 @@ html {
 body {
   margin: 0;
   padding: 24px 16px;
-  background-color: #E9EEF7;
+  background-color: #EAEFF4;
   font-family: Arial, Helvetica, sans-serif;
-  color: #222222;
+  color: #000000;
 }
 
 
@@ -25,7 +25,7 @@ body {
 
 
 header {
-  padding: 18px 24px;
+  padding: 13px 24px;
   border-bottom: 3px solid #1668C1;
 }
 
@@ -43,14 +43,14 @@ h1 {
 
 
 nav {
-  padding: 16px 16px;
-  background-color: #F7F9FC;
+  padding: 12px 15px;
+  background-color: #F7FAFD;
   border-right: 1px solid #E3E8F0;
 }
 
 .nhan-menu {
   margin-bottom: 8px;
-  font-size: 11px;
+  font-size: 10px;
   font-weight: bold;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -61,6 +61,7 @@ nav a {
   display: block;
   padding: 5px 0;
   font-size: 14px;
+  font-weight: bold;
   color: #1668C1;
   text-decoration: none;
 }
@@ -81,7 +82,7 @@ section {
 
 h2 {
   margin: 0 0 6px;
-  padding: 8px 12px;
+  padding: 6px 12px;
   background-color: #1668C1;
   color: #FFFFFF;
   font-size: 14px;
