@@ -4,11 +4,12 @@
 
 body {
   margin: 0;
-  padding: 24px 16px;
+  padding: 24px 16px 32px;
   background: #ffffff;
-  font-family: Georgia, "Times New Roman", serif;
-  line-height: 1.7;
-  color: #222;
+  color: #000000;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+  line-height: 1.65;
 }
 
 .bai-viet {
@@ -41,7 +42,7 @@ body {
 
 .bai-viet p {
   margin: 0 0 16px;
-  text-align: justify;
+  text-align: left;
 }
 
 .bai-viet p::first-letter {
@@ -55,8 +56,9 @@ body {
 
 .tieu-de-phu {
   margin: 0 0 16px;
-  padding: 6px 12px;
+  padding: 4px 12px;
   background: #1565C0;
   color: #ffffff;
   text-align: right;
+  line-height: 1.2;
 }
