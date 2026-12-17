@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1a2435;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.may-tinh {
+  width: 320px;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: #111827;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+  height: 80px;
+  margin-bottom: 12px;
+  padding: 13px 16px;
+  border-radius: 10px;
+  background-color: #022c22;
+  font-family: Consolas, "Courier New", monospace;
+  text-align: right;
+  overflow: hidden;
+}
+
+.phep-tinh {
+  height: 16px;
+  font-size: 14px;
+  line-height: 16px;
+  color: #4ade80;
+  white-space: nowrap;
+}
+
+.ket-qua {
+  height: 34px;
+  font-size: 34px;
+  line-height: 34px;
+  font-weight: 500;
+  color: #4ade80;
+  white-space: nowrap;
+}
+
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.nut {
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+  background-color: #25313f;
+  color: #e5e7eb;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nut:active {
+  filter: brightness(0.85);
+}
+
+.nut-khong {
+  grid-column: span 2;
+}
+
+.nut-phep {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+.nut-xoa {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+.nut-bang {
+  background-color: #16a34a;
+  color: #ffffff;
+}
