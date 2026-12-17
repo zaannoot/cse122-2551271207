@@ -20,8 +20,13 @@ ex12/
 ├── js/
 │   └── script.js
 └── images/
-    └── Nen.gif
+    ├── Nen.gif
+    └── demo.png
 ```
+
+## Ảnh demo
+
+![Demo](images/demo.png)
 
 ## Kỹ thuật chính
 
