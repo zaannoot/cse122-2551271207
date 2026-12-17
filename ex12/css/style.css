@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background: url("../images/Nen.gif") repeat;
+}
+
+.khung-bai {
+  width: 420px;
+  max-width: 100%;
+  padding: 22px 18px 20px;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(21, 101, 192, 0.18), 0 2px 6px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.to-lich {
+  border: 1px solid #ccc;
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 16px 12px 18px;
+}
+
+.to-lich::before {
+  content: "";
+  display: block;
+  height: 5px;
+  margin: -16px -12px 12px;
+  border-radius: 5px 5px 0 0;
+  background: linear-gradient(90deg, #c62828, #ef5350, #c62828);
+}
+
+.to-lich .nam {
+  color: #C62828;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.to-lich .thang {
+  color: #1565C0;
+  font-size: 18px;
+  margin-top: 2px;
+}
+
+.to-lich .ngay {
+  color: #C62828;
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1.1;
+  margin: 6px 0 4px;
+}
+
+.to-lich .thu {
+  color: #1565C0;
+  font-size: 18px;
+}
+
+.chao {
+  color: #C62828;
+  font-size: 17px;
+  font-style: italic;
+  margin: 16px 0;
+}
+
+#form-lich {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+  padding: 12px 10px;
+  background: #f5f9ff;
+}
+
+#form-lich input {
+  width: 68px;
+  padding: 8px 6px;
+  font-size: 14px;
+  font-family: inherit;
+  text-align: center;
+  color: #1a1a1a;
+  background: #ffffff;
+  border: 1px solid #90b4dc;
+  border-radius: 5px;
+  outline: none;
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+#form-lich input::-webkit-outer-spin-button,
+#form-lich input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+#form-lich input:focus {
+  border-color: #1565C0;
+  box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.15);
+}
+
+#form-lich input::placeholder {
+  color: #8a9bb0;
+}
+
+#form-lich button {
+  padding: 9px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background: #1565C0;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+#form-lich button:hover {
+  background: #0d47a1;
+}
+
+#form-lich button:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 440px) {
+  .khung-bai {
+    padding: 18px 12px;
+  }
+
+  #form-lich {
+    flex-wrap: wrap;
+  }
+
+  #form-lich input {
+    flex: 1 1 72px;
+    width: auto;
+  }
+}
