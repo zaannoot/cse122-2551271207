@@ -21,8 +21,13 @@ ex13/
 │   └── script.js
 └── images/
     ├── 00.gif … 09.gif
-    └── haicham.gif
+    ├── haicham.gif
+    └── demo.png
 ```
+
+## Ảnh demo
+
+![Demo](images/demo.png)
 
 ## Kỹ thuật chính
 
