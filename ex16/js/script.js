@@ -3,16 +3,16 @@ const chanTrangEl = document.getElementById("chan-trang");
 const thanhNhapEl = document.getElementById("thanh-nhap");
 const oNhapEl = document.getElementById("o-nhap");
 
-let congViec = [
+const congViec = [
   { ten: "Đọc chương HTML5 cơ bản", xong: true },
   { ten: "Làm bài tập CSS Grid", xong: false },
   { ten: "Quay video OBS nộp bài", xong: false },
 ];
 
-function veDanhSach() {
+const veDanhSach = () => {
   danhSachEl.textContent = "";
 
-  congViec.forEach(function (viec, viTri) {
+  congViec.forEach((viec, viTri) => {
     const dong = document.createElement("li");
     if (viec.xong) dong.classList.add("done");
 
@@ -32,12 +32,12 @@ function veDanhSach() {
     dong.appendChild(tenViec);
     dong.appendChild(nutXoa);
 
-    dong.addEventListener("click", function () {
+    dong.addEventListener("click", () => {
       congViec[viTri].xong = !congViec[viTri].xong;
       veDanhSach();
     });
 
-    nutXoa.addEventListener("click", function (suKien) {
+    nutXoa.addEventListener("click", (suKien) => {
       suKien.stopPropagation();
       congViec.splice(viTri, 1);
       veDanhSach();
@@ -46,13 +46,11 @@ function veDanhSach() {
     danhSachEl.appendChild(dong);
   });
 
-  const chuaXong = congViec.filter(function (viec) {
-    return !viec.xong;
-  }).length;
-  chanTrangEl.textContent = "Còn " + chuaXong + " việc chưa hoàn thành";
-}
+  const chuaXong = congViec.filter((viec) => !viec.xong).length;
+  chanTrangEl.textContent = `Còn ${chuaXong} việc chưa hoàn thành`;
+};
 
-thanhNhapEl.addEventListener("submit", function (suKien) {
+thanhNhapEl.addEventListener("submit", (suKien) => {
   suKien.preventDefault();
   const ten = oNhapEl.value.trim();
   if (ten === "") return;
