@@ -13,5 +13,6 @@ desktop.ini
 *.tmp
 *.zip
 
-# Thư viện
+# Thư viện & kết quả build
 node_modules/
+dist/
