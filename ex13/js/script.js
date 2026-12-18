@@ -55,6 +55,11 @@
     anh.loiChao.textContent = chaoTheoGio(gio);
   };
 
-  capNhat();
-  setInterval(capNhat, 1000);
+  const henGio = () => {
+    const bayGio = new Date();
+    capNhat();
+    setTimeout(henGio, 1000 - bayGio.getMilliseconds());
+  };
+
+  henGio();
 })();
