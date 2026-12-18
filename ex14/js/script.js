@@ -33,7 +33,7 @@ const danhSachKyQuan = [
 
 const luoiKyQuan = document.getElementById("luoi-ky-quan");
 
-danhSachKyQuan.forEach(function (kyQuan, viTri) {
+danhSachKyQuan.forEach((kyQuan, viTri) => {
   const the = document.createElement("article");
   the.className = "the";
 
@@ -45,7 +45,7 @@ danhSachKyQuan.forEach(function (kyQuan, viTri) {
   noiDung.className = "noi-dung";
 
   const tieuDe = document.createElement("h3");
-  tieuDe.textContent = (viTri + 1) + ". " + kyQuan.ten;
+  tieuDe.textContent = `${viTri + 1}. ${kyQuan.ten}`;
 
   const moTa = document.createElement("p");
   moTa.textContent = kyQuan.moTa;
