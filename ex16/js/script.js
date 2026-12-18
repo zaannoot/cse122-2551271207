@@ -3,61 +3,78 @@ const chanTrangEl = document.getElementById("chan-trang");
 const thanhNhapEl = document.getElementById("thanh-nhap");
 const oNhapEl = document.getElementById("o-nhap");
 
+let idTiepTheo = 0;
+
 const congViec = [
-  { ten: "Đọc chương HTML5 cơ bản", xong: true },
-  { ten: "Làm bài tập CSS Grid", xong: false },
-  { ten: "Quay video OBS nộp bài", xong: false },
+  { id: idTiepTheo++, ten: "Đọc chương HTML5 cơ bản", xong: true },
+  { id: idTiepTheo++, ten: "Làm bài tập CSS Grid", xong: false },
+  { id: idTiepTheo++, ten: "Quay video OBS nộp bài", xong: false },
 ];
 
-const veDanhSach = () => {
-  danhSachEl.textContent = "";
+const taoDong = (viec) => {
+  const dong = document.createElement("li");
+  dong.dataset.id = viec.id;
+  dong.classList.toggle("done", viec.xong);
 
-  congViec.forEach((viec, viTri) => {
-    const dong = document.createElement("li");
-    if (viec.xong) dong.classList.add("done");
+  const oKiem = document.createElement("span");
+  oKiem.className = "o-kiem";
 
-    const oKiem = document.createElement("span");
-    oKiem.className = "o-kiem";
+  const tenViec = document.createElement("span");
+  tenViec.className = "ten-viec";
+  tenViec.textContent = viec.ten;
 
-    const tenViec = document.createElement("span");
-    tenViec.className = "ten-viec";
-    tenViec.textContent = viec.ten;
+  const nutXoa = document.createElement("button");
+  nutXoa.type = "button";
+  nutXoa.className = "nut-xoa";
+  nutXoa.textContent = "Xoá";
 
-    const nutXoa = document.createElement("button");
-    nutXoa.type = "button";
-    nutXoa.className = "nut-xoa";
-    nutXoa.textContent = "Xoá";
+  dong.appendChild(oKiem);
+  dong.appendChild(tenViec);
+  dong.appendChild(nutXoa);
+  return dong;
+};
 
-    dong.appendChild(oKiem);
-    dong.appendChild(tenViec);
-    dong.appendChild(nutXoa);
+const timViTri = (dong) => congViec.findIndex((viec) => viec.id === Number(dong.dataset.id));
 
-    dong.addEventListener("click", () => {
-      congViec[viTri].xong = !congViec[viTri].xong;
-      veDanhSach();
-    });
-
-    nutXoa.addEventListener("click", (suKien) => {
-      suKien.stopPropagation();
-      congViec.splice(viTri, 1);
-      veDanhSach();
-    });
-
-    danhSachEl.appendChild(dong);
-  });
-
+const capNhatChanTrang = () => {
   const chuaXong = congViec.filter((viec) => !viec.xong).length;
   chanTrangEl.textContent = `Còn ${chuaXong} việc chưa hoàn thành`;
 };
+
+const danhDau = (dong) => {
+  const viTri = timViTri(dong);
+  if (viTri === -1) return;
+  const viec = congViec[viTri];
+  viec.xong = !viec.xong;
+  dong.classList.toggle("done", viec.xong);
+  capNhatChanTrang();
+};
+
+danhSachEl.addEventListener("click", (suKien) => {
+  const dong = suKien.target.closest("li");
+  if (!dong) return;
+  if (suKien.target.closest(".nut-xoa")) {
+    const viTri = timViTri(dong);
+    if (viTri === -1) return;
+    congViec.splice(viTri, 1);
+    dong.remove();
+    capNhatChanTrang();
+    return;
+  }
+  danhDau(dong);
+});
 
 thanhNhapEl.addEventListener("submit", (suKien) => {
   suKien.preventDefault();
   const ten = oNhapEl.value.trim();
   if (ten === "") return;
-  congViec.push({ ten: ten, xong: false });
+  const viec = { id: idTiepTheo++, ten: ten, xong: false };
+  congViec.push(viec);
+  danhSachEl.appendChild(taoDong(viec));
   oNhapEl.value = "";
-  veDanhSach();
+  capNhatChanTrang();
   oNhapEl.focus();
 });
 
-veDanhSach();
+congViec.forEach((viec) => danhSachEl.appendChild(taoDong(viec)));
+capNhatChanTrang();
