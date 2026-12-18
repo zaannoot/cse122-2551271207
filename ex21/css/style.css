@@ -206,6 +206,42 @@ body {
     text-align: center;
 }
 
+/* ----- Gộp về 1 cột trên thiết bị di động ----- */
+@media (max-width: 768px) {
+    .layout {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .banner {
+        padding: 10px 16px;
+        background-image: none;
+    }
+
+    .menu {
+        padding-top: 0;
+    }
+
+    .main {
+        padding: 20px 16px 24px;
+    }
+
+    .qc {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .ad {
+        width: 138px;
+    }
+}
+
 /* ----- Chế độ tối ----- */
 @media (prefers-color-scheme: dark) {
     :root {
