@@ -185,3 +185,18 @@ h3 {
   }
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #6cb0f5;
+    --nav-active: #a9d2ff;
+    --section-bg: #1a5fa8;
+    --page-bg: #0e151d;
+    --surface: #151f2a;
+    --nav-bg: #121b24;
+    --border: #26323f;
+    --divider: #2b3a4a;
+    --text: #e6edf3;
+    --muted: #9aa7b4;
+    --shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  }
+}
