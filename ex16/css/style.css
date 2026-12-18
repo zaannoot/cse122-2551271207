@@ -118,6 +118,10 @@ header p {
   cursor: pointer;
 }
 
+.nut-them:hover {
+  background-color: var(--primary-hover);
+}
+
 .nut-them:active {
   filter: brightness(0.9);
 }
@@ -149,6 +153,10 @@ header p {
   cursor: pointer;
 }
 
+.danh-sach li:hover {
+  background-color: var(--row-hover);
+}
+
 .o-kiem {
   width: 21px;
   height: 21px;
@@ -176,6 +184,10 @@ header p {
   font-size: 13px;
   cursor: pointer;
   flex-shrink: 0;
+}
+
+.nut-xoa:hover {
+  background-color: var(--delete-bg-hover);
 }
 
 .nut-xoa:active {
