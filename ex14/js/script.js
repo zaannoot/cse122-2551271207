@@ -40,6 +40,8 @@ danhSachKyQuan.forEach((kyQuan, viTri) => {
   const anh = document.createElement("img");
   anh.src = kyQuan.anh;
   anh.alt = kyQuan.ten;
+  anh.width = 320;
+  anh.height = 150;
 
   const noiDung = document.createElement("div");
   noiDung.className = "noi-dung";
