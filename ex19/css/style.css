@@ -6,14 +6,14 @@ body {
     color: #111111;
 }
 
-.bo-cuc {
+.layout {
     display: grid;
     grid-template-columns: 300px 1fr;
     gap: 24px;
     align-items: start;
 }
 
-.anh img {
+.image img {
     display: block;
     width: 100%;
     border-radius: 8px;
@@ -28,34 +28,34 @@ h1 {
     text-shadow: 2px 2px 2px rgba(120, 110, 90, 0.45), 4px 4px 6px rgba(0, 0, 0, 0.2);
 }
 
-.khung {
+.content-box {
     border: 2px dashed #e07b00;
     border-radius: 8px;
     padding: 17px 20px 19px;
 }
 
-.khung p {
+.content-box p {
     margin: 0 0 15px;
     font-size: 18px;
     line-height: 1.65;
     text-align: justify;
 }
 
-.khung p:last-child {
+.content-box p:last-child {
     margin-bottom: 0;
 }
 
-.tu-khoa {
+.keyword {
     font-weight: 700;
     color: #c62828;
 }
 
 @media (max-width: 640px) {
-    .bo-cuc {
+    .layout {
         grid-template-columns: 1fr;
     }
 
-    .anh img {
+    .image img {
         max-width: 300px;
     }
 }
