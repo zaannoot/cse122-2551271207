@@ -52,6 +52,13 @@
     return 'Chào buổi tối!';
   };
 
+  const updateGreeting = () => {
+    const text = getGreeting();
+    if (greeting.textContent !== text) {
+      greeting.textContent = text;
+    }
+  };
+
   const showError = (message) => {
     errorMessage.textContent = message;
     errorMessage.hidden = false;
@@ -89,6 +96,7 @@
 
   form.addEventListener('input', clearError);
 
-  greeting.textContent = getGreeting();
+  updateGreeting();
   fillToday();
+  setInterval(updateGreeting, 60000);
 })();
