@@ -53,5 +53,6 @@ ex20/
 
 ## Author — Tác giả
 
-- MSSV: 2551271189
-- Môn học: CSE122 — Lập trình Web
+- MSSV: 2551271207
+- Tên: Mai Thị Quyên
+  
