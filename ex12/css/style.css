@@ -133,6 +133,13 @@ body {
   transform: translateY(1px);
 }
 
+.error-message {
+  margin: 10px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #C62828;
+}
+
 @media (max-width: 440px) {
   .calendar-card {
     padding: 18px 12px;

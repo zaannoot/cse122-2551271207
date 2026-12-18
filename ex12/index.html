@@ -17,12 +17,14 @@
 
     <p class="greeting" id="greeting">Chào buổi chiều!</p>
 
-    <form id="calendar-form">
+    <form id="calendar-form" novalidate>
       <input type="number" id="input-day" name="day" placeholder="Ngày" aria-label="Ngày" min="1" max="31" required>
       <input type="number" id="input-month" name="month" placeholder="Tháng" aria-label="Tháng" min="1" max="12" required>
       <input type="number" id="input-year" name="year" placeholder="Năm" aria-label="Năm" min="1900" max="2100" required>
       <button type="submit">In lịch</button>
     </form>
+
+    <p class="error-message" id="error-message" role="alert" hidden></p>
   </main>
 
   <script src="js/script.js"></script>

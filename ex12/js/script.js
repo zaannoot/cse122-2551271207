@@ -12,14 +12,17 @@
   const dayInput = document.getElementById('input-day');
   const monthInput = document.getElementById('input-month');
   const yearInput = document.getElementById('input-year');
+  const errorMessage = document.getElementById('error-message');
 
   const weekdayFormat = new Intl.DateTimeFormat('vi-VN', { weekday: 'long' });
+
+  const toNumber = (value) => (String(value).trim() === '' ? NaN : Number(value));
 
   const isValidDate = (day, month, year) => {
     if (!Number.isInteger(day) || !Number.isInteger(month) || !Number.isInteger(year)) {
       return false;
     }
-    if (month < 1 || month > 12 || day < 1 || day > 31) {
+    if (month < 1 || month > 12 || day < 1 || day > 31 || year < 1900 || year > 2100) {
       return false;
     }
     const check = new Date(year, month - 1, day);
@@ -49,6 +52,16 @@
     return 'Chào buổi tối!';
   };
 
+  const showError = (message) => {
+    errorMessage.textContent = message;
+    errorMessage.hidden = false;
+  };
+
+  const clearError = () => {
+    errorMessage.textContent = '';
+    errorMessage.hidden = true;
+  };
+
   const fillToday = () => {
     const today = new Date();
     const day = today.getDate();
@@ -62,16 +75,19 @@
 
   form.addEventListener('submit', (event) => {
     event.preventDefault();
-    const day = parseInt(dayInput.value, 10);
-    const month = parseInt(monthInput.value, 10);
-    const year = parseInt(yearInput.value, 10);
+    const day = toNumber(dayInput.value);
+    const month = toNumber(monthInput.value);
+    const year = toNumber(yearInput.value);
 
     if (!isValidDate(day, month, year)) {
-      calendar.weekday.textContent = 'Ngày không hợp lệ';
+      showError('Ngày không hợp lệ');
       return;
     }
+    clearError();
     printCalendar(day, month, year);
   });
+
+  form.addEventListener('input', clearError);
 
   greeting.textContent = getGreeting();
   fillToday();
