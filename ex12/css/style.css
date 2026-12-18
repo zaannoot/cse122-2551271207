@@ -1,3 +1,29 @@
+:root {
+  --primary: #1565C0;
+  --button-bg: #1565C0;
+  --button-bg-hover: #0d47a1;
+  --button-text: #ffffff;
+  --accent: #C62828;
+  --accent-soft: #ef5350;
+  --text: #1a1a1a;
+  --placeholder: #8a9bb0;
+  --card-bg: rgba(255, 255, 255, 0.94);
+  --calendar-bg: #ffffff;
+  --calendar-border: #cccccc;
+  --form-bg: #f5f9ff;
+  --input-bg: #ffffff;
+  --input-border: #90b4dc;
+  --focus-ring: rgba(21, 101, 192, 0.15);
+  --shadow: 0 10px 28px rgba(21, 101, 192, 0.18), 0 2px 6px rgba(0, 0, 0, 0.08);
+  --error-color: #C62828;
+  --page-bg: #ffffff;
+  --page-pattern: url("../images/Nen.gif");
+  --radius-card: 10px;
+  --radius-md: 8px;
+  --radius-sm: 6px;
+  --radius-xs: 5px;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -10,23 +36,25 @@ body {
   align-items: center;
   justify-content: center;
   font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-  background: url("../images/Nen.gif") repeat;
+  background-color: var(--page-bg);
+  background-image: var(--page-pattern);
+  background-repeat: repeat;
 }
 
 .calendar-card {
   width: 420px;
   max-width: 100%;
   padding: 22px 18px 20px;
-  background: rgba(255, 255, 255, 0.94);
-  border-radius: 10px;
-  box-shadow: 0 10px 28px rgba(21, 101, 192, 0.18), 0 2px 6px rgba(0, 0, 0, 0.08);
+  background: var(--card-bg);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow);
   text-align: center;
 }
 
 .calendar {
-  border: 1px solid #ccc;
-  background: #ffffff;
-  border-radius: 6px;
+  border: 1px solid var(--calendar-border);
+  background: var(--calendar-bg);
+  border-radius: var(--radius-sm);
   padding: 16px 12px 18px;
 }
 
@@ -35,40 +63,8 @@ body {
   display: block;
   height: 5px;
   margin: -16px -12px 12px;
-  border-radius: 5px 5px 0 0;
-  background: linear-gradient(90deg, #c62828, #ef5350, #c62828);
-}
-
-.calendar .year {
-  color: #C62828;
-  font-size: 14px;
-  letter-spacing: 1px;
-}
-
-.calendar .month {
-  color: #1565C0;
-  font-size: 18px;
-  margin-top: 2px;
-}
-
-.calendar .day {
-  color: #C62828;
-  font-size: 52px;
-  font-weight: bold;
-  line-height: 1.1;
-  margin: 6px 0 4px;
-}
-
-.calendar .weekday {
-  color: #1565C0;
-  font-size: 18px;
-}
-
-.greeting {
-  color: #C62828;
-  font-size: 17px;
-  font-style: italic;
-  margin: 16px 0;
+  border-radius: var(--radius-xs) var(--radius-xs) 0 0;
+  background: linear-gradient(90deg, var(--accent), var(--accent-soft), var(--accent));
 }
 
 .calendar div:empty::before,
@@ -76,15 +72,47 @@ body {
   content: "\00A0";
 }
 
+.calendar .year {
+  color: var(--accent);
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.calendar .month {
+  color: var(--primary);
+  font-size: 18px;
+  margin-top: 2px;
+}
+
+.calendar .day {
+  color: var(--accent);
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1.1;
+  margin: 6px 0 4px;
+}
+
+.calendar .weekday {
+  color: var(--primary);
+  font-size: 18px;
+}
+
+.greeting {
+  color: var(--accent);
+  font-size: 17px;
+  font-style: italic;
+  margin: 16px 0;
+}
+
 #calendar-form {
   display: flex;
   gap: 10px;
   align-items: flex-end;
   justify-content: center;
-  border: 2px solid #1565C0;
-  border-radius: 8px;
+  border: 2px solid var(--primary);
+  border-radius: var(--radius-md);
   padding: 12px 10px;
-  background: #f5f9ff;
+  background: var(--form-bg);
 }
 
 .field {
@@ -98,7 +126,7 @@ body {
 .field label {
   font-size: 14px;
   font-weight: 600;
-  color: #1a1a1a;
+  color: var(--text);
 }
 
 #calendar-form input {
@@ -107,10 +135,10 @@ body {
   font-size: 14px;
   font-family: inherit;
   text-align: center;
-  color: #1a1a1a;
-  background: #ffffff;
-  border: 1px solid #90b4dc;
-  border-radius: 5px;
+  color: var(--text);
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: var(--radius-xs);
   outline: none;
   appearance: textfield;
   -moz-appearance: textfield;
@@ -123,12 +151,12 @@ body {
 }
 
 #calendar-form input:focus {
-  border-color: #1565C0;
-  box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.15);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px var(--focus-ring);
 }
 
 #calendar-form input::placeholder {
-  color: #8a9bb0;
+  color: var(--placeholder);
 }
 
 #calendar-form button {
@@ -136,16 +164,16 @@ body {
   font-size: 14px;
   font-family: inherit;
   font-weight: 600;
-  color: #ffffff;
-  background: #1565C0;
+  color: var(--button-text);
+  background: var(--button-bg);
   border: none;
-  border-radius: 5px;
+  border-radius: var(--radius-xs);
   cursor: pointer;
   white-space: nowrap;
 }
 
 #calendar-form button:hover {
-  background: #0d47a1;
+  background: var(--button-bg-hover);
 }
 
 #calendar-form button:active {
@@ -156,7 +184,7 @@ body {
   margin: 10px 0 0;
   font-size: 14px;
   font-weight: 600;
-  color: #C62828;
+  color: var(--error-color);
 }
 
 @media (max-width: 440px) {
