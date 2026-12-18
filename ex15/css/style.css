@@ -1,3 +1,21 @@
+:root {
+  --page-bg: #1a2435;
+  --calc-bg: #111827;
+  --calc-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  --display-bg: #022c22;
+  --display-text: #4ade80;
+  --key-bg: #25313f;
+  --key-text: #e5e7eb;
+  --key-text-light: #ffffff;
+  --key-operator-bg: #0d6efd;
+  --key-clear-bg: #dc2626;
+  --key-equal-bg: #16a34a;
+  --focus-ring: #93c5fd;
+  --radius-calc: 16px;
+  --radius-display: 10px;
+  --radius-key: 10px;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -8,24 +26,24 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #1a2435;
+  background-color: var(--page-bg);
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
 .may-tinh {
   width: 320px;
   padding: 16px;
-  border-radius: 16px;
-  background-color: #111827;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  border-radius: var(--radius-calc);
+  background-color: var(--calc-bg);
+  box-shadow: var(--calc-shadow);
 }
 
 .man-hinh {
   height: 80px;
   margin-bottom: 12px;
   padding: 13px 16px;
-  border-radius: 10px;
-  background-color: #022c22;
+  border-radius: var(--radius-display);
+  background-color: var(--display-bg);
   font-family: Consolas, "Courier New", monospace;
   text-align: right;
   overflow: hidden;
@@ -35,7 +53,7 @@ body {
   height: 16px;
   font-size: 14px;
   line-height: 16px;
-  color: #4ade80;
+  color: var(--display-text);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -46,7 +64,7 @@ body {
   font-size: 34px;
   line-height: 34px;
   font-weight: 500;
-  color: #4ade80;
+  color: var(--display-text);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -61,9 +79,9 @@ body {
 .nut {
   height: 42px;
   border: none;
-  border-radius: 10px;
-  background-color: #25313f;
-  color: #e5e7eb;
+  border-radius: var(--radius-key);
+  background-color: var(--key-bg);
+  color: var(--key-text);
   font-family: Arial, Helvetica, sans-serif;
   font-size: 15px;
   font-weight: 400;
@@ -83,7 +101,7 @@ body {
 }
 
 .nut:focus-visible {
-  outline: 2px solid #93c5fd;
+  outline: 2px solid var(--focus-ring);
   outline-offset: 2px;
 }
 
@@ -92,16 +110,16 @@ body {
 }
 
 .nut-phep {
-  background-color: #0d6efd;
-  color: #ffffff;
+  background-color: var(--key-operator-bg);
+  color: var(--key-text-light);
 }
 
 .nut-xoa {
-  background-color: #dc2626;
-  color: #ffffff;
+  background-color: var(--key-clear-bg);
+  color: var(--key-text-light);
 }
 
 .nut-bang {
-  background-color: #16a34a;
-  color: #ffffff;
+  background-color: var(--key-equal-bg);
+  color: var(--key-text-light);
 }
