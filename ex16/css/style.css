@@ -104,6 +104,10 @@ header p {
   padding: 7px 0 12px;
 }
 
+.danh-sach:empty {
+  display: none;
+}
+
 .danh-sach li {
   display: flex;
   align-items: center;
@@ -176,6 +180,15 @@ li.done .ten-viec {
   color: #6b7280;
   font-size: 13px;
   line-height: 18px;
+}
+
+.trong-rong {
+  margin: 0;
+  padding: 26px 24px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 20px;
+  color: #6b7280;
 }
 
 @media (max-width: 620px) {

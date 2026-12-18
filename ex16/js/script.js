@@ -1,4 +1,5 @@
 const danhSachEl = document.getElementById("danh-sach");
+const trongRongEl = document.getElementById("trong-rong");
 const chanTrangEl = document.getElementById("chan-trang");
 const thanhNhapEl = document.getElementById("thanh-nhap");
 const oNhapEl = document.getElementById("o-nhap");
@@ -43,6 +44,7 @@ const timViTri = (dong) => congViec.findIndex((viec) => viec.id === Number(dong.
 const capNhatChanTrang = () => {
   const chuaXong = congViec.filter((viec) => !viec.xong).length;
   chanTrangEl.textContent = `Còn ${chuaXong} việc chưa hoàn thành`;
+  trongRongEl.hidden = congViec.length > 0;
 };
 
 const danhDau = (dong) => {
