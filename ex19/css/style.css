@@ -77,3 +77,15 @@ h1 {
         max-width: 300px;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #14120f;
+        --text: #f3efe6;
+        --title: #e3bd4b;
+        --title-shadow: 2px 2px 2px rgba(0, 0, 0, 0.55), 4px 4px 6px rgba(0, 0, 0, 0.45);
+        --image-shadow: 1px 3px 7px rgba(0, 0, 0, 0.55);
+        --frame-border: #f59e42;
+        --keyword: #ff7b6b;
+    }
+}
