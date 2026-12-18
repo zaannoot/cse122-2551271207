@@ -1,0 +1,10 @@
+{
+  "name": "cse122-ex13-dong-ho-so",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài 13: Đồng hồ số điện tử thời gian thực (setInterval)",
+  "author": "Mai Thị Quyên - msv 2551271207",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
