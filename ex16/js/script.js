@@ -18,6 +18,10 @@ const taoDong = (viec) => {
 
   const oKiem = document.createElement("span");
   oKiem.className = "o-kiem";
+  oKiem.setAttribute("role", "checkbox");
+  oKiem.setAttribute("tabindex", "0");
+  oKiem.setAttribute("aria-checked", String(viec.xong));
+  oKiem.setAttribute("aria-label", `Đánh dấu hoàn thành: ${viec.ten}`);
 
   const tenViec = document.createElement("span");
   tenViec.className = "ten-viec";
@@ -47,6 +51,7 @@ const danhDau = (dong) => {
   const viec = congViec[viTri];
   viec.xong = !viec.xong;
   dong.classList.toggle("done", viec.xong);
+  dong.querySelector(".o-kiem").setAttribute("aria-checked", String(viec.xong));
   capNhatChanTrang();
 };
 
@@ -62,6 +67,15 @@ danhSachEl.addEventListener("click", (suKien) => {
     return;
   }
   danhDau(dong);
+});
+
+danhSachEl.addEventListener("keydown", (suKien) => {
+  const oKiem = suKien.target.closest(".o-kiem");
+  if (!oKiem) return;
+  if (suKien.key !== " " && suKien.key !== "Enter") return;
+  suKien.preventDefault();
+  const dong = oKiem.closest("li");
+  if (dong) danhDau(dong);
 });
 
 thanhNhapEl.addEventListener("submit", (suKien) => {
