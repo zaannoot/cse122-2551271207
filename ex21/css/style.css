@@ -205,3 +205,18 @@ body {
     line-height: 16px;
     text-align: center;
 }
+
+/* ----- Chế độ tối ----- */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #14100f;
+        --content-bg: #14100f;
+        --text: #f3ecec;
+        --heading-color: #ff8a80;
+        --highlight-bg: #5a4a14;
+        --box-border: #3a3230;
+        --ad-bg: #1d1716;
+        --ad-border: #3a3230;
+        --ad-caption: #c9bcbc;
+    }
+}
