@@ -1,15 +1,30 @@
+:root {
+  --page-bg: #FAF3E0;
+  --title-color: #E65100;
+  --table-bg: #FFFFFF;
+  --row-odd: #FFFFFF;
+  --row-even: #FDF8EF;
+  --row-hover: #FBEFD5;
+  --border-color: #E0D6C2;
+  --header-bg: #E65100;
+  --header-text: #FFFFFF;
+  --text-color: #000000;
+  --footer-text: #555555;
+  --table-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
 body {
   margin: 0;
   padding: 32px 16px;
-  background-color: #FAF3E0;
-  color: #000000;
+  background-color: var(--page-bg);
+  color: var(--text-color);
   font-family: "Times New Roman", Times, serif;
 }
 
 h1 {
   margin: 0 0 20px;
   font-size: 26px;
-  color: #E65100;
+  color: var(--title-color);
   text-align: center;
 }
 
@@ -29,22 +44,22 @@ h1 {
 
 table {
   width: 100%;
-  background-color: #FFFFFF;
+  background-color: var(--table-bg);
   border-collapse: collapse;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--table-shadow);
 }
 
 thead th {
   padding: 9px 12px;
-  background-color: #E65100;
-  color: #FFFFFF;
+  background-color: var(--header-bg);
+  color: var(--header-text);
   font-weight: bold;
   text-align: left;
 }
 
 td {
   padding: 9px 12px;
-  border-bottom: 1px solid #E0D6C2;
+  border-bottom: 1px solid var(--border-color);
 }
 
 th:first-child,
@@ -59,11 +74,15 @@ td:last-child {
 }
 
 tbody tr:nth-child(odd) {
-  background-color: #FFFFFF;
+  background-color: var(--row-odd);
 }
 
 tbody tr:nth-child(even) {
-  background-color: #FDF8EF;
+  background-color: var(--row-even);
+}
+
+tbody tr:hover {
+  background-color: var(--row-hover);
 }
 
 .visually-hidden {
@@ -82,9 +101,9 @@ tbody tr:nth-child(even) {
   max-width: 900px;
   margin: 24px auto 0;
   padding-top: 8px;
-  border-top: 1px solid #E0D6C2;
+  border-top: 1px solid var(--border-color);
   font-size: 15px;
-  color: #555555;
+  color: var(--footer-text);
   text-align: right;
 }
 
@@ -107,3 +126,17 @@ tbody tr:nth-child(even) {
   }
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #1c1916;
+    --title-color: #ff8f4d;
+    --table-bg: #24201c;
+    --row-odd: #24201c;
+    --row-even: #2c2722;
+    --row-hover: #3a332b;
+    --border-color: #453d34;
+    --text-color: #f2ece2;
+    --footer-text: #b9b1a5;
+    --table-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+  }
+}
