@@ -6,27 +6,24 @@ const TOAN_TU = ["+", "−", "×", "÷"];
 let cacPhanTu = [];
 let vuaTinhXong = false;
 
-function laSo(phanTu) {
-  return phanTu !== undefined && /^[0-9.]+$/.test(phanTu);
-}
+const laSo = (phanTu) => phanTu !== undefined && /^[0-9.]+$/.test(phanTu);
 
-function demNgoacMo() {
+const demNgoacMo = () => {
   let dem = 0;
-  cacPhanTu.forEach(function (pt) {
+  cacPhanTu.forEach((pt) => {
     if (pt === "(") dem++;
     if (pt === ")") dem--;
   });
   return dem;
-}
+};
 
-function dinhDang() {
-  return cacPhanTu
+const dinhDang = () =>
+  cacPhanTu
     .join(" ")
     .replace(/\( /g, "(")
     .replace(/ \)/g, ")");
-}
 
-function capNhatManHinh() {
+const capNhatManHinh = () => {
   phepTinhEl.textContent = dinhDang();
   if (cacPhanTu.length === 0) return;
   const chuoi = cacPhanTu.join("") + ")".repeat(demNgoacMo());
@@ -35,9 +32,9 @@ function capNhatManHinh() {
   } catch (loi) {
     // biểu thức chưa hoàn chỉnh: giữ nguyên kết quả trước đó
   }
-}
+};
 
-function themChuSo(chuSo) {
+const themChuSo = (chuSo) => {
   const cuoi = cacPhanTu[cacPhanTu.length - 1];
   if (laSo(cuoi)) {
     if (cuoi === "0" && chuSo !== ".") {
@@ -50,9 +47,9 @@ function themChuSo(chuSo) {
   } else {
     cacPhanTu.push(chuSo);
   }
-}
+};
 
-function themDauCham() {
+const themDauCham = () => {
   const cuoi = cacPhanTu[cacPhanTu.length - 1];
   if (laSo(cuoi)) {
     if (!cuoi.includes(".")) cacPhanTu[cacPhanTu.length - 1] = cuoi + ".";
@@ -61,9 +58,9 @@ function themDauCham() {
   } else {
     cacPhanTu.push("0.");
   }
-}
+};
 
-function themToanTu(toanTu) {
+const themToanTu = (toanTu) => {
   const cuoi = cacPhanTu[cacPhanTu.length - 1];
   if (cuoi === undefined || cuoi === "(") {
     if (toanTu === "−") cacPhanTu.push("−");
@@ -85,9 +82,9 @@ function themToanTu(toanTu) {
   } else {
     cacPhanTu.push(toanTu);
   }
-}
+};
 
-function themNgoac() {
+const themNgoac = () => {
   const cuoi = cacPhanTu[cacPhanTu.length - 1];
   if (cuoi === undefined || cuoi === "(" || TOAN_TU.includes(cuoi)) {
     cacPhanTu.push("(");
@@ -96,14 +93,14 @@ function themNgoac() {
   } else {
     cacPhanTu.push("×", "(");
   }
-}
+};
 
-function themPhanTram() {
+const themPhanTram = () => {
   const cuoi = cacPhanTu[cacPhanTu.length - 1];
   if (laSo(cuoi) || cuoi === ")") cacPhanTu.push("%");
-}
+};
 
-function tinhBieuThuc(chuoi) {
+const tinhBieuThuc = (chuoi) => {
   const s = chuoi
     .replace(/\s+/g, "")
     .replace(/−/g, "-")
@@ -111,20 +108,18 @@ function tinhBieuThuc(chuoi) {
     .replace(/÷/g, "/");
   let i = 0;
 
-  function xem() {
-    return s[i];
-  }
+  const xem = () => s[i];
 
-  function docSo() {
+  const docSo = () => {
     const batDau = i;
     while (i < s.length && /[0-9.]/.test(s[i])) i++;
     if (batDau === i) throw new Error("Thiếu số");
     const giaTri = Number(s.slice(batDau, i));
     if (!isFinite(giaTri)) throw new Error("Số không hợp lệ");
     return giaTri;
-  }
+  };
 
-  function donThuc() {
+  const donThuc = () => {
     let giaTri;
     if (xem() === "(") {
       i++;
@@ -142,9 +137,9 @@ function tinhBieuThuc(chuoi) {
       giaTri = giaTri / 100;
     }
     return giaTri;
-  }
+  };
 
-  function bieuThucNhan() {
+  const bieuThucNhan = () => {
     let giaTri = donThuc();
     while (xem() === "*" || xem() === "/") {
       const op = s[i++];
@@ -152,9 +147,9 @@ function tinhBieuThuc(chuoi) {
       giaTri = op === "*" ? giaTri * phai : giaTri / phai;
     }
     return giaTri;
-  }
+  };
 
-  function bieuThucCong() {
+  const bieuThucCong = () => {
     let giaTri = bieuThucNhan();
     while (xem() === "+" || xem() === "-") {
       const op = s[i++];
@@ -162,20 +157,18 @@ function tinhBieuThuc(chuoi) {
       giaTri = op === "+" ? giaTri + phai : giaTri - phai;
     }
     return giaTri;
-  }
+  };
 
   if (s === "") throw new Error("Biểu thức rỗng");
   const ketQua = bieuThucCong();
   if (i < s.length) throw new Error("Ký tự không hợp lệ");
   if (!isFinite(ketQua)) throw new Error("Không tính được");
   return ketQua;
-}
+};
 
-function lamTron(giaTri) {
-  return Math.round(giaTri * 1e10) / 1e10;
-}
+const lamTron = (giaTri) => Math.round(giaTri * 1e10) / 1e10;
 
-function tinhKetQua() {
+const tinhKetQua = () => {
   if (cacPhanTu.length === 0) return;
   if (demNgoacMo() > 0) cacPhanTu.push(")");
   try {
@@ -189,16 +182,16 @@ function tinhKetQua() {
     cacPhanTu = [];
   }
   vuaTinhXong = true;
-}
+};
 
-function xoaHet() {
+const xoaHet = () => {
   cacPhanTu = [];
   vuaTinhXong = false;
   phepTinhEl.textContent = "";
   ketQuaEl.textContent = "0";
-}
+};
 
-function xoaKyTu() {
+const xoaKyTu = () => {
   if (vuaTinhXong) {
     xoaHet();
     return;
@@ -211,9 +204,9 @@ function xoaKyTu() {
     cacPhanTu.pop();
   }
   capNhatManHinh();
-}
+};
 
-function bamNut(giaTri) {
+const bamNut = (giaTri) => {
   if (giaTri === "C") {
     xoaHet();
     return;
@@ -243,15 +236,15 @@ function bamNut(giaTri) {
     themToanTu(giaTri);
   }
   capNhatManHinh();
-}
+};
 
-document.querySelectorAll(".nut").forEach(function (nut) {
-  nut.addEventListener("click", function () {
+document.querySelectorAll(".nut").forEach((nut) => {
+  nut.addEventListener("click", () => {
     bamNut(nut.dataset.giaTri);
   });
 });
 
-document.addEventListener("keydown", function (suKien) {
+document.addEventListener("keydown", (suKien) => {
   const phim = suKien.key;
   if (/^[0-9.]$/.test(phim)) {
     bamNut(phim);
