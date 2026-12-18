@@ -1,3 +1,12 @@
+:root {
+  --page-bg: #f1f2f5;
+  --clock-bg: #000000;
+  --greeting-bg: #ffffff;
+  --greeting-color: #c62828;
+  --radius: 24px;
+  --radius-sm: 16px;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -5,7 +14,7 @@
 body {
   margin: 0;
   padding: 2px 2px 28px;
-  background: #f1f2f5;
+  background: var(--page-bg);
   font-family: "Times New Roman", Times, serif;
 }
 
@@ -20,8 +29,8 @@ body {
   gap: clamp(10px, 4.6vw, 60px);
   height: 422px;
   padding: 56px 16px 0;
-  background: #000000;
-  border-radius: 24px;
+  background: var(--clock-bg);
+  border-radius: var(--radius);
   opacity: 0;
   transition: opacity 0.2s ease;
 }
@@ -45,9 +54,9 @@ body {
   width: 88%;
   margin: 46px auto 0;
   padding: 26px 12px 28px;
-  background: #ffffff;
-  border-radius: 24px;
-  color: #c62828;
+  background: var(--greeting-bg);
+  border-radius: var(--radius);
+  color: var(--greeting-color);
   font-size: clamp(26px, 8.6vw, 112px);
   font-weight: bold;
   line-height: 1.15;
@@ -57,10 +66,10 @@ body {
 
 @media (max-width: 560px) {
   .dong-ho {
-    gap: 10px;
+    gap: 6px;
     height: 176px;
-    padding: 24px 8px 0;
-    border-radius: 16px;
+    padding: 24px 4px 0;
+    border-radius: var(--radius-sm);
   }
 
   .dong-ho .so,
@@ -71,6 +80,21 @@ body {
   .loi-chao {
     margin-top: 22px;
     padding: 14px 8px 16px;
-    border-radius: 16px;
+    border-radius: var(--radius-sm);
+  }
+}
+
+@media (max-width: 340px) {
+  .dong-ho {
+    gap: 4px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #10151c;
+    --clock-bg: #000000;
+    --greeting-bg: #1a212b;
+    --greeting-color: #ff6b6b;
   }
 }
