@@ -1,0 +1,167 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    background: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #111111;
+    background: #ffffff;
+}
+
+/* ===== Khung bố cục 4 vùng: banner / menu / main / qc ===== */
+.layout {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr) 160px;
+    grid-template-rows: 75px minmax(0, 1fr);
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+    min-height: 100vh;
+}
+
+/* ----- Vùng Banner ----- */
+.banner {
+    grid-area: banner;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0 24px;
+    background-color: #c62828;
+    background-image: url("../images/Nen_banner.jpg");
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: auto 100%;
+    color: #ffffff;
+}
+
+.banner-logo {
+    display: block;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    border-radius: 6px;
+}
+
+.site-title {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* ----- Vùng Menu dọc ----- */
+.menu {
+    grid-area: menu;
+    padding-top: 10px;
+    background: linear-gradient(180deg, #c62828 0%, #8e0000 100%);
+}
+
+.menu a {
+    display: block;
+    padding: 14px 16px 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 17px;
+    text-decoration: none;
+}
+
+/* ----- Vùng Nội dung chính ----- */
+.main {
+    grid-area: main;
+    padding: 24px 24px 28px;
+    background: #ffffff;
+}
+
+.main h1 {
+    margin: 0 0 11px;
+    color: #c62828;
+    font-size: 24px;
+    line-height: 1.2;
+}
+
+.topic-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0 0 19px;
+    padding: 11px 18px;
+    list-style: none;
+    background: #ffe082;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 19px;
+}
+
+.topic-list li {
+    display: inline-flex;
+    align-items: center;
+}
+
+.topic-list li::before {
+    content: "•";
+    margin-right: 8px;
+}
+
+.topic-list li + li {
+    margin-left: 12px;
+}
+
+.content-box {
+    padding: 30px 14px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.content-box p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.content-box .center-text {
+    margin-top: 12px;
+    line-height: 1.25;
+    text-align: center;
+}
+
+/* ----- Vùng Quảng cáo ----- */
+.qc {
+    grid-area: qc;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 11px;
+    background: #ffffff;
+}
+
+.ad {
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    background: #ffffff;
+}
+
+.ad img {
+    display: block;
+    width: 100%;
+}
+
+.ad figcaption {
+    padding: 6px 8px;
+    border-top: 1px solid #e0e0e0;
+    color: #444444;
+    font-size: 12px;
+    line-height: 16px;
+    text-align: center;
+}
