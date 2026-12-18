@@ -71,6 +71,11 @@ body {
   margin: 16px 0;
 }
 
+.calendar div:empty::before,
+.greeting:empty::before {
+  content: "\00A0";
+}
+
 #calendar-form {
   display: flex;
   gap: 10px;
