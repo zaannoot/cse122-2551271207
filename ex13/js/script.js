@@ -22,12 +22,12 @@
 
   function chaoTheoGio(gio) {
     if (gio < 12) {
-      return 'Chào buổi sáng';
+      return 'Chào buổi sáng!';
     }
     if (gio < 18) {
-      return 'Chào buổi chiều';
+      return 'Chào buổi chiều!';
     }
-    return 'Chào buổi tối';
+    return 'Chào buổi tối!';
   }
 
   function hienThiHaiCham(hien) {
