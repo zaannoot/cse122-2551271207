@@ -1,3 +1,32 @@
+/* ===== Biến màu & kích thước dùng chung ===== */
+:root {
+    --banner-bg: #c62828;
+    --banner-text: #ffffff;
+    --menu-top: #c62828;
+    --menu-bottom: #8e0000;
+    --menu-text: #ffffff;
+    --menu-separator: rgba(255, 255, 255, 0.2);
+    --menu-hover: rgba(255, 255, 255, 0.14);
+    --focus-ring: #ffd54f;
+    --page-bg: #ffffff;
+    --content-bg: #ffffff;
+    --text: #111111;
+    --heading-color: #c62828;
+    --highlight-bg: #ffe082;
+    --box-border: #e0e0e0;
+    --ad-bg: #ffffff;
+    --ad-border: #e0e0e0;
+    --ad-caption: #444444;
+    --menu-width: 200px;
+    --ads-width: 160px;
+    --banner-height: 75px;
+    --site-title-size: 22px;
+    --heading-size: 24px;
+    --gutter: 24px;
+    --radius: 8px;
+    --radius-sm: 6px;
+}
+
 *,
 *::before,
 *::after {
@@ -5,22 +34,22 @@
 }
 
 html {
-    background: #ffffff;
+    background: var(--page-bg);
 }
 
 body {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
-    color: #111111;
-    background: #ffffff;
+    color: var(--text);
+    background: var(--page-bg);
 }
 
 /* ===== Khung bố cục 4 vùng: banner / menu / main / qc ===== */
 .layout {
     display: grid;
-    grid-template-columns: 200px minmax(0, 1fr) 160px;
-    grid-template-rows: 75px minmax(0, 1fr);
+    grid-template-columns: var(--menu-width) minmax(0, 1fr) var(--ads-width);
+    grid-template-rows: var(--banner-height) minmax(0, 1fr);
     grid-template-areas:
         "banner banner banner"
         "menu main qc";
@@ -33,13 +62,13 @@ body {
     display: flex;
     align-items: center;
     gap: 14px;
-    padding: 0 24px;
-    background-color: #c62828;
+    padding: 0 var(--gutter);
+    background-color: var(--banner-bg);
     background-image: url("../images/Nen_banner.jpg");
     background-repeat: no-repeat;
     background-position: right center;
     background-size: auto 100%;
-    color: #ffffff;
+    color: var(--banner-text);
 }
 
 .banner-logo {
@@ -47,12 +76,12 @@ body {
     flex-shrink: 0;
     width: 52px;
     height: 52px;
-    border-radius: 6px;
+    border-radius: var(--radius-sm);
 }
 
 .site-title {
     margin: 0;
-    font-size: 22px;
+    font-size: var(--site-title-size);
     font-weight: 700;
     line-height: 1.2;
 }
@@ -61,14 +90,14 @@ body {
 .menu {
     grid-area: menu;
     padding-top: 10px;
-    background: linear-gradient(180deg, #c62828 0%, #8e0000 100%);
+    background: linear-gradient(180deg, var(--menu-top) 0%, var(--menu-bottom) 100%);
 }
 
 .menu a {
     display: block;
     padding: 14px 16px 10px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-    color: #ffffff;
+    border-bottom: 1px solid var(--menu-separator);
+    color: var(--menu-text);
     font-size: 14px;
     line-height: 17px;
     text-decoration: none;
@@ -76,25 +105,25 @@ body {
 }
 
 .menu a:hover {
-    background-color: rgba(255, 255, 255, 0.14);
+    background-color: var(--menu-hover);
 }
 
 .menu a:focus-visible {
-    outline: 2px solid #ffd54f;
+    outline: 2px solid var(--focus-ring);
     outline-offset: -2px;
 }
 
 /* ----- Vùng Nội dung chính ----- */
 .main {
     grid-area: main;
-    padding: 24px 24px 28px;
-    background: #ffffff;
+    padding: 24px var(--gutter) 28px;
+    background: var(--content-bg);
 }
 
 .main h1 {
     margin: 0 0 11px;
-    color: #c62828;
-    font-size: 24px;
+    color: var(--heading-color);
+    font-size: var(--heading-size);
     line-height: 1.2;
 }
 
@@ -105,8 +134,8 @@ body {
     margin: 0 0 19px;
     padding: 11px 18px;
     list-style: none;
-    background: #ffe082;
-    border-radius: 8px;
+    background: var(--highlight-bg);
+    border-radius: var(--radius);
     font-size: 13px;
     line-height: 19px;
 }
@@ -127,9 +156,9 @@ body {
 
 .content-box {
     padding: 30px 14px;
-    border: 1px solid #e0e0e0;
-    border-radius: 8px;
-    background: #ffffff;
+    border: 1px solid var(--box-border);
+    border-radius: var(--radius);
+    background: var(--content-bg);
 }
 
 .content-box p {
@@ -151,15 +180,15 @@ body {
     flex-direction: column;
     gap: 15px;
     padding: 15px 11px;
-    background: #ffffff;
+    background: var(--page-bg);
 }
 
 .ad {
     margin: 0;
     overflow: hidden;
-    border: 1px solid #e0e0e0;
-    border-radius: 6px;
-    background: #ffffff;
+    border: 1px solid var(--ad-border);
+    border-radius: var(--radius-sm);
+    background: var(--ad-bg);
 }
 
 .ad img {
@@ -170,8 +199,8 @@ body {
 
 .ad figcaption {
     padding: 6px 8px;
-    border-top: 1px solid #e0e0e0;
-    color: #444444;
+    border-top: 1px solid var(--ad-border);
+    color: var(--ad-caption);
     font-size: 12px;
     line-height: 16px;
     text-align: center;
