@@ -6,6 +6,11 @@ body {
     color: #111111;
 }
 
+.page {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
 .layout {
     display: grid;
     grid-template-columns: 300px 1fr;
