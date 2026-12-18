@@ -3,6 +3,12 @@ const hoTen = document.getElementById("ho-ten");
 const email = document.getElementById("email");
 const matKhau = document.getElementById("mat-khau");
 const xacNhan = document.getElementById("xac-nhan");
+const tbHoTen = document.getElementById("tb-ho-ten");
+const tbEmail = document.getElementById("tb-email");
+const tbMatKhau = document.getElementById("tb-mat-khau");
+const tbXacNhan = document.getElementById("tb-xac-nhan");
+const tbThanhCong = document.getElementById("tb-thanh-cong");
+const cacONhap = [hoTen, email, matKhau, xacNhan];
 
 const theDuyetEmail = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
 
@@ -67,24 +73,22 @@ function hienThiKetQua(oNhap, oThongBao, ketQua) {
 }
 
 function kiemTraHoTenVaHienThi() {
-    hienThiKetQua(hoTen, document.getElementById("tb-ho-ten"), kiemTraHoTen(hoTen.value));
+    hienThiKetQua(hoTen, tbHoTen, kiemTraHoTen(hoTen.value));
 }
 
 function kiemTraEmailVaHienThi() {
-    hienThiKetQua(email, document.getElementById("tb-email"), kiemTraEmail(email.value));
+    hienThiKetQua(email, tbEmail, kiemTraEmail(email.value));
 }
 
 function kiemTraMatKhauVaHienThi() {
-    hienThiKetQua(matKhau, document.getElementById("tb-mat-khau"), kiemTraMatKhau(matKhau.value));
+    hienThiKetQua(matKhau, tbMatKhau, kiemTraMatKhau(matKhau.value));
 }
 
 function kiemTraXacNhanVaHienThi() {
-    hienThiKetQua(xacNhan, document.getElementById("tb-xac-nhan"), kiemTraXacNhan(xacNhan.value));
+    hienThiKetQua(xacNhan, tbXacNhan, kiemTraXacNhan(xacNhan.value));
 }
 
-const tbThanhCong = document.getElementById("tb-thanh-cong");
-
-[hoTen, email, matKhau, xacNhan].forEach((oNhap) => {
+cacONhap.forEach((oNhap) => {
     oNhap.addEventListener("input", () => {
         tbThanhCong.hidden = true;
     });
@@ -110,10 +114,10 @@ theDk.addEventListener("submit", (suKien) => {
     const ketQuaMatKhau = kiemTraMatKhau(matKhau.value);
     const ketQuaXacNhan = kiemTraXacNhan(xacNhan.value);
 
-    hienThiKetQua(hoTen, document.getElementById("tb-ho-ten"), ketQuaHoTen);
-    hienThiKetQua(email, document.getElementById("tb-email"), ketQuaEmail);
-    hienThiKetQua(matKhau, document.getElementById("tb-mat-khau"), ketQuaMatKhau);
-    hienThiKetQua(xacNhan, document.getElementById("tb-xac-nhan"), ketQuaXacNhan);
+    hienThiKetQua(hoTen, tbHoTen, ketQuaHoTen);
+    hienThiKetQua(email, tbEmail, ketQuaEmail);
+    hienThiKetQua(matKhau, tbMatKhau, ketQuaMatKhau);
+    hienThiKetQua(xacNhan, tbXacNhan, ketQuaXacNhan);
 
     const tatCaHopLe =
         ketQuaHoTen.hopLe && ketQuaEmail.hopLe && ketQuaMatKhau.hopLe && ketQuaXacNhan.hopLe;
@@ -126,7 +130,7 @@ theDk.addEventListener("submit", (suKien) => {
     }
 
     tbThanhCong.hidden = true;
-    const oNhapLoi = [hoTen, email, matKhau, xacNhan].find((oNhap) =>
+    const oNhapLoi = cacONhap.find((oNhap) =>
         oNhap.classList.contains("loi")
     );
     if (oNhapLoi) {
