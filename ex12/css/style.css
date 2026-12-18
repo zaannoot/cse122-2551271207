@@ -79,12 +79,26 @@ body {
 #calendar-form {
   display: flex;
   gap: 10px;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
   border: 2px solid #1565C0;
   border-radius: 8px;
   padding: 12px 10px;
   background: #f5f9ff;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
 }
 
 #calendar-form input {
@@ -154,8 +168,11 @@ body {
     flex-wrap: wrap;
   }
 
-  #calendar-form input {
+  .field {
     flex: 1 1 72px;
-    width: auto;
+  }
+
+  .field input {
+    width: 100%;
   }
 }

@@ -18,9 +18,18 @@
     <p class="greeting" id="greeting" aria-live="polite"></p>
 
     <form id="calendar-form" novalidate>
-      <input type="number" id="input-day" name="day" placeholder="Ngày" aria-label="Ngày" min="1" max="31" required>
-      <input type="number" id="input-month" name="month" placeholder="Tháng" aria-label="Tháng" min="1" max="12" required>
-      <input type="number" id="input-year" name="year" placeholder="Năm" aria-label="Năm" min="1900" max="2100" required>
+      <div class="field">
+        <label for="input-day">Ngày</label>
+        <input type="number" id="input-day" name="day" placeholder="Ngày" min="1" max="31" required>
+      </div>
+      <div class="field">
+        <label for="input-month">Tháng</label>
+        <input type="number" id="input-month" name="month" placeholder="Tháng" min="1" max="12" required>
+      </div>
+      <div class="field">
+        <label for="input-year">Năm</label>
+        <input type="number" id="input-year" name="year" placeholder="Năm" min="1900" max="2100" required>
+      </div>
       <button type="submit">In lịch</button>
     </form>
 
