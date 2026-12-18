@@ -41,6 +41,12 @@ header h1 {
   border: 1px solid #e0e6df;
   border-radius: 8px;
   background-color: #ffffff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.the:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
 .the img {
