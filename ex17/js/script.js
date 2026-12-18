@@ -61,6 +61,7 @@ function kiemTraXacNhan(giaTri) {
 function hienThiKetQua(oNhap, oThongBao, ketQua) {
     oNhap.classList.toggle("ok", ketQua.hopLe);
     oNhap.classList.toggle("loi", !ketQua.hopLe);
+    oNhap.setAttribute("aria-invalid", String(!ketQua.hopLe));
     oThongBao.className = ketQua.hopLe ? "tb ok" : "tb loi";
     oThongBao.textContent = (ketQua.hopLe ? "\u2713 " : "\u2717 ") + ketQua.thongBao;
 }
