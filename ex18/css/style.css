@@ -19,20 +19,20 @@ h1 span {
     font-weight: 400;
 }
 
-.cot-bai {
+.article-body {
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 24px;
 }
 
-.cot-bai p {
+.article-body p {
     margin: 0 0 12px;
     font-size: 16px;
     line-height: 1.65;
     text-align: justify;
 }
 
-.cot-bai p:first-of-type::first-letter {
+.article-body p:first-of-type::first-letter {
     float: left;
     margin: -4px 6px 0 0;
     font-size: 3rem;
@@ -40,13 +40,13 @@ h1 span {
     color: #e65100;
 }
 
-.cot-bai img {
+.article-body img {
     display: block;
     width: 100%;
     border-radius: 8px;
 }
 
-.hop-phu {
+.sidebar {
     margin-top: 19px;
     padding: 12px 17px 13px;
     background: #f4fbf4;
@@ -54,31 +54,31 @@ h1 span {
     border-radius: 8px;
 }
 
-.hop-phu h2 {
+.sidebar h2 {
     margin: 0 0 8px;
     font-size: 19.2px;
     font-style: italic;
     color: #2e7d32;
 }
 
-.hop-phu ul {
+.sidebar ul {
     margin: 0;
     padding-left: 15px;
     columns: 2;
     column-gap: 16px;
 }
 
-.hop-phu li {
+.sidebar li {
     font-size: 16px;
     line-height: 1.75;
 }
 
 @media (max-width: 620px) {
-    .cot-bai {
+    .article-body {
         grid-template-columns: 1fr;
     }
 
-    .hop-phu ul {
+    .sidebar ul {
         columns: 1;
     }
 }
