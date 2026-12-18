@@ -1,0 +1,10 @@
+{
+  "name": "cse122-ex21-portal-grid-areas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas",
+  "author": "Mai Thị Quyên - msv 2551271207",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
