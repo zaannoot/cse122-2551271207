@@ -10,6 +10,7 @@
     giayDonVi: document.getElementById('giay-don-vi'),
     loiChao: document.getElementById('loi-chao')
   };
+  const khungDongHo = document.getElementById('dong-ho');
   const cacDauHaiCham = document.querySelectorAll('.dau-hai-cham');
   let hienDauHaiCham = true;
 
@@ -53,6 +54,7 @@
     hienDauHaiCham = !hienDauHaiCham;
 
     anh.loiChao.textContent = chaoTheoGio(gio);
+    khungDongHo.classList.add('hien');
   };
 
   const henGio = () => {

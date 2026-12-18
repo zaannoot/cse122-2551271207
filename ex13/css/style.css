@@ -22,6 +22,12 @@ body {
   padding: 56px 16px 0;
   background: #000000;
   border-radius: 24px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.dong-ho.hien {
+  opacity: 1;
 }
 
 .dong-ho .so,
