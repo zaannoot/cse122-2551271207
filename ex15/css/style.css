@@ -123,3 +123,27 @@ body {
   background-color: var(--key-equal-bg);
   color: var(--key-text-light);
 }
+
+@media (max-width: 360px) {
+  body {
+    padding: 12px;
+  }
+
+  .may-tinh {
+    width: 100%;
+    max-width: 320px;
+    padding: 12px;
+  }
+
+  .ban-phim {
+    gap: 6px;
+  }
+
+  .nut {
+    height: 40px;
+  }
+
+  .ket-qua {
+    font-size: 30px;
+  }
+}
