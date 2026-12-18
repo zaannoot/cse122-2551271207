@@ -1,3 +1,28 @@
+:root {
+    --page-bg: #fff7ed;
+    --card-bg: #ffffff;
+    --card-border: #fed7aa;
+    --text: #111827;
+    --heading: #c2410c;
+    --muted: #646b7a;
+    --label: #374151;
+    --input-bg: #ffffff;
+    --input-text: #000000;
+    --input-border: #d1d5db;
+    --error: #dc2626;
+    --error-bg: #fef2f2;
+    --ok: #16a34a;
+    --btn-bg: #c2410c;
+    --btn-bg-hover: #9a3412;
+    --btn-text: #ffffff;
+    --success-text: #15803d;
+    --success-bg: #f0fdf4;
+    --success-border: #bbf7d0;
+    --focus-ring: #c2410c;
+    --radius-card: 12px;
+    --radius-md: 8px;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -5,9 +30,9 @@
 body {
     margin: 0;
     padding: 21px 11px;
-    background: #fff7ed;
+    background: var(--page-bg);
     font-family: "Segoe UI", Tahoma, Verdana, Arial, sans-serif;
-    color: #111827;
+    color: var(--text);
 }
 
 .the-dk {
@@ -15,23 +40,23 @@ body {
     max-width: 100%;
     margin: 0 auto;
     padding: 20px 25px 23px;
-    background: #ffffff;
-    border: 1px solid #fed7aa;
-    border-radius: 12px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius-card);
 }
 
 .the-dk h1 {
     margin: 0 0 3px;
     font-size: 19px;
     line-height: 1.2;
-    color: #c2410c;
+    color: var(--heading);
 }
 
 .mo-ta {
     margin: 0 0 16px;
     font-size: 13px;
     line-height: 1.3;
-    color: #646b7a;
+    color: var(--muted);
 }
 
 .nhom {
@@ -44,7 +69,7 @@ body {
     font-size: 12px;
     font-weight: 700;
     line-height: 1.33;
-    color: #374151;
+    color: var(--label);
 }
 
 .nhom input {
@@ -54,25 +79,25 @@ body {
     font-family: inherit;
     font-size: 13px;
     line-height: 1.35;
-    color: #000000;
-    background: #ffffff;
-    border: 2px solid #d1d5db;
-    border-radius: 8px;
+    color: var(--input-text);
+    background: var(--input-bg);
+    border: 2px solid var(--input-border);
+    border-radius: var(--radius-md);
 }
 
 .nhom input:focus-visible {
-    outline: 2px solid #c2410c;
+    outline: 2px solid var(--focus-ring);
     outline-offset: 2px;
 }
 
 .nhom input.loi {
-    background: #fef2f2;
-    border-color: #dc2626;
+    background: var(--error-bg);
+    border-color: var(--error);
 }
 
 .nhom input.ok {
-    background: #ffffff;
-    border-color: #16a34a;
+    background: var(--input-bg);
+    border-color: var(--ok);
 }
 
 .tb {
@@ -86,11 +111,11 @@ body {
 }
 
 .tb.loi {
-    color: #dc2626;
+    color: var(--error);
 }
 
 .tb.ok {
-    color: #16a34a;
+    color: var(--ok);
 }
 
 .the-dk button {
@@ -101,19 +126,19 @@ body {
     font-size: 13px;
     font-weight: 700;
     line-height: 1.35;
-    color: #ffffff;
-    background: #c2410c;
+    color: var(--btn-text);
+    background: var(--btn-bg);
     border: none;
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     cursor: pointer;
 }
 
 .the-dk button:hover {
-    background: #9a3412;
+    background: var(--btn-bg-hover);
 }
 
 .the-dk button:focus-visible {
-    outline: 2px solid #c2410c;
+    outline: 2px solid var(--focus-ring);
     outline-offset: 2px;
 }
 
@@ -122,10 +147,10 @@ body {
     padding: 8px 12px;
     font-size: 12px;
     line-height: 1.4;
-    color: #15803d;
-    background: #f0fdf4;
-    border: 1px solid #bbf7d0;
-    border-radius: 8px;
+    color: var(--success-text);
+    background: var(--success-bg);
+    border: 1px solid var(--success-border);
+    border-radius: var(--radius-md);
 }
 
 @media (max-width: 560px) {
