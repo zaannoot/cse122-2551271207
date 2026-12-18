@@ -99,3 +99,13 @@ h1 span {
         columns: 1;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #1b1712;
+        --text: #f5efe6;
+        --accent: #ffb066;
+        --sidebar-bg: #142318;
+        --sidebar-border: #66bb6a;
+    }
+}
