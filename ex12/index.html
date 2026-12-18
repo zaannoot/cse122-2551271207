@@ -7,20 +7,20 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main class="khung-bai">
-    <div class="to-lich" id="ket-qua">
-      <div class="nam" id="nam">2026</div>
-      <div class="thang" id="thang">Tháng 12</div>
-      <div class="ngay" id="ngay">17</div>
-      <div class="thu" id="thu">Thứ Năm</div>
+  <main class="calendar-card">
+    <div class="calendar" id="calendar">
+      <div class="year" id="year">2026</div>
+      <div class="month" id="month">Tháng 12</div>
+      <div class="day" id="day">17</div>
+      <div class="weekday" id="weekday">Thứ Năm</div>
     </div>
 
-    <p class="chao" id="loi-chao">Chào buổi chiều!</p>
+    <p class="greeting" id="greeting">Chào buổi chiều!</p>
 
-    <form id="form-lich">
-      <input type="number" id="nhap-ngay" name="ngay" placeholder="Ngày" aria-label="Ngày" min="1" max="31" required>
-      <input type="number" id="nhap-thang" name="thang" placeholder="Tháng" aria-label="Tháng" min="1" max="12" required>
-      <input type="number" id="nhap-nam" name="nam" placeholder="Năm" aria-label="Năm" min="1900" max="2100" required>
+    <form id="calendar-form">
+      <input type="number" id="input-day" name="day" placeholder="Ngày" aria-label="Ngày" min="1" max="31" required>
+      <input type="number" id="input-month" name="month" placeholder="Tháng" aria-label="Tháng" min="1" max="12" required>
+      <input type="number" id="input-year" name="year" placeholder="Năm" aria-label="Năm" min="1900" max="2100" required>
       <button type="submit">In lịch</button>
     </form>
   </main>
