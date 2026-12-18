@@ -58,7 +58,11 @@ body {
     background: #ffffff;
     border: 2px solid #d1d5db;
     border-radius: 8px;
-    outline: none;
+}
+
+.nhom input:focus-visible {
+    outline: 2px solid #c2410c;
+    outline-offset: 2px;
 }
 
 .nhom input.loi {
@@ -106,6 +110,11 @@ body {
 
 .the-dk button:hover {
     background: #9a3412;
+}
+
+.the-dk button:focus-visible {
+    outline: 2px solid #c2410c;
+    outline-offset: 2px;
 }
 
 .tb-thanh-cong {
