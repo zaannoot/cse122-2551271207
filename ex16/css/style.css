@@ -1,3 +1,27 @@
+:root {
+  --page-bg: #f6f7fb;
+  --panel-bg: #ffffff;
+  --text: #000000;
+  --shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+  --primary: #6d28d9;
+  --primary-hover: #5b21b6;
+  --on-primary: #ffffff;
+  --header-subtext: #ede9fe;
+  --separator: #ede9fe;
+  --row-hover: #f7f4ff;
+  --input-border: #d6d0e7;
+  --muted: #9ca3af;
+  --checkbox-border: #a78bfa;
+  --delete-bg: #fde2e2;
+  --delete-bg-hover: #fbd0d0;
+  --delete-text: #b91c1c;
+  --footer-text: #6b7280;
+  --focus-ring: #6d28d9;
+  --radius-card: 12px;
+  --radius-md: 8px;
+  --radius-sm: 6px;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -20,23 +44,23 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #f6f7fb;
-  color: #000000;
+  background-color: var(--page-bg);
+  color: var(--text);
   font-family: Arial, Helvetica, sans-serif;
 }
 
 .ung-dung {
   width: 600px;
-  background-color: #ffffff;
-  border-radius: 12px;
+  background-color: var(--panel-bg);
+  border-radius: var(--radius-card);
   overflow: hidden;
-  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--shadow);
 }
 
 header {
   padding: 18px 24px 16px;
-  background-color: #6d28d9;
-  color: #ffffff;
+  background-color: var(--primary);
+  color: var(--on-primary);
 }
 
 header h1 {
@@ -49,7 +73,7 @@ header p {
   margin: 3px 0 0;
   font-size: 13px;
   line-height: 18px;
-  color: #ede9fe;
+  color: var(--header-subtext);
 }
 
 .thanh-nhap {
@@ -57,7 +81,7 @@ header p {
   display: flex;
   gap: 12px;
   padding: 18px 24px;
-  border-bottom: 1px solid #ede9fe;
+  border-bottom: 1px solid var(--separator);
 }
 
 .thanh-nhap input {
@@ -65,29 +89,29 @@ header p {
   min-width: 0;
   height: 40px;
   padding: 0 14px;
-  border: 1px solid #d6d0e7;
-  border-radius: 8px;
+  border: 1px solid var(--input-border);
+  border-radius: var(--radius-md);
   font-family: inherit;
   font-size: 14px;
-  color: #000000;
+  color: var(--text);
 }
 
 .thanh-nhap input::placeholder {
-  color: #9ca3af;
+  color: var(--muted);
 }
 
 .thanh-nhap input:focus {
   outline: none;
-  border-color: #6d28d9;
+  border-color: var(--primary);
 }
 
 .nut-them {
   height: 40px;
   padding: 0 19px;
   border: none;
-  border-radius: 8px;
-  background-color: #6d28d9;
-  color: #ffffff;
+  border-radius: var(--radius-md);
+  background-color: var(--primary);
+  color: var(--on-primary);
   font-family: inherit;
   font-size: 14px;
   font-weight: 700;
@@ -114,8 +138,8 @@ header p {
   padding: 11.5px 24px;
   background-image: repeating-linear-gradient(
     to right,
-    #ede9fe 0,
-    #ede9fe 2.64px,
+    var(--separator) 0,
+    var(--separator) 2.64px,
     transparent 2.64px,
     transparent 3.55px
   );
@@ -129,8 +153,8 @@ header p {
   width: 21px;
   height: 21px;
   margin-right: 11px;
-  border: 2px solid #a78bfa;
-  border-radius: 6px;
+  border: 2px solid var(--checkbox-border);
+  border-radius: var(--radius-sm);
   flex-shrink: 0;
 }
 
@@ -145,9 +169,9 @@ header p {
   margin-left: 12px;
   padding: 5px 12px;
   border: none;
-  border-radius: 6px;
-  background-color: #fde2e2;
-  color: #b91c1c;
+  border-radius: var(--radius-sm);
+  background-color: var(--delete-bg);
+  color: var(--delete-text);
   font-family: inherit;
   font-size: 13px;
   cursor: pointer;
@@ -161,23 +185,23 @@ header p {
 .nut-them:focus-visible,
 .nut-xoa:focus-visible,
 .o-kiem:focus-visible {
-  outline: 2px solid #6d28d9;
+  outline: 2px solid var(--focus-ring);
   outline-offset: 2px;
 }
 
 li.done .o-kiem {
-  background-color: #6d28d9;
-  border-color: #6d28d9;
+  background-color: var(--primary);
+  border-color: var(--primary);
 }
 
 li.done .ten-viec {
-  color: #9ca3af;
+  color: var(--muted);
   text-decoration: line-through;
 }
 
 .chan-trang {
   padding: 18px 24px 16px;
-  color: #6b7280;
+  color: var(--footer-text);
   font-size: 13px;
   line-height: 18px;
 }
@@ -188,7 +212,7 @@ li.done .ten-viec {
   text-align: center;
   font-size: 14px;
   line-height: 20px;
-  color: #6b7280;
+  color: var(--footer-text);
 }
 
 @media (max-width: 620px) {
