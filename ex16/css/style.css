@@ -240,3 +240,22 @@ li.done .ten-viec {
     flex-direction: column;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #111827;
+    --panel-bg: #1f2937;
+    --text: #f9fafb;
+    --shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+    --primary: #7c3aed;
+    --primary-hover: #8b5cf6;
+    --separator: #3a3355;
+    --row-hover: #273244;
+    --input-border: #4b5563;
+    --delete-bg: #7f1d1d;
+    --delete-bg-hover: #991b1b;
+    --delete-text: #fecaca;
+    --footer-text: #9ca3af;
+    --focus-ring: #a78bfa;
+  }
+}
