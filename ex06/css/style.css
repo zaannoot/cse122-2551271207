@@ -2,6 +2,7 @@ body {
   margin: 0;
   padding: 32px 16px;
   background-color: #FAF3E0;
+  color: #000000;
   font-family: "Times New Roman", Times, serif;
 }
 
@@ -12,7 +13,7 @@ h1 {
   text-align: center;
 }
 
-.bo-cuc {
+.layout {
   display: grid;
   grid-template-columns: 220px 1fr;
   gap: 24px;
@@ -21,8 +22,9 @@ h1 {
   align-items: start;
 }
 
-.anh-minh-hoa {
+.dish-image {
   width: 100%;
+  height: auto;
 }
 
 table {
@@ -64,13 +66,44 @@ tbody tr:nth-child(even) {
   background-color: #FDF8EF;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.page-footer {
+  max-width: 900px;
+  margin: 24px auto 0;
+  padding-top: 8px;
+  border-top: 1px solid #E0D6C2;
+  font-size: 15px;
+  color: #555555;
+  text-align: right;
+}
+
+.page-footer p {
+  margin: 0;
+}
+
 @media (max-width: 600px) {
-  .bo-cuc {
+  .layout {
     grid-template-columns: 1fr;
   }
 
-  .anh-minh-hoa {
+  .dish-image {
     max-width: 220px;
     margin: 0 auto;
   }
+
+  .page-footer {
+    text-align: left;
+  }
 }
+
