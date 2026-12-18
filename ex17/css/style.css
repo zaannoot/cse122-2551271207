@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 21px 11px;
+    background: #fff7ed;
+    font-family: "Segoe UI", Tahoma, Verdana, Arial, sans-serif;
+    color: #111827;
+}
+
+.the-dk {
+    width: 560px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 20px 0 23px 25px;
+    background: #ffffff;
+    border: 1px solid #fed7aa;
+    border-radius: 12px;
+}
+
+.the-dk h1 {
+    margin: 0 0 3px;
+    font-size: 19px;
+    line-height: 1.2;
+    color: #c2410c;
+}
+
+.mo-ta {
+    margin: 0 0 16px;
+    font-size: 13px;
+    line-height: 1.3;
+    color: #646b7a;
+}
+
+.nhom {
+    margin-bottom: 12px;
+}
+
+.nhom label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.33;
+    color: #374151;
+}
+
+.nhom input {
+    display: block;
+    width: 100%;
+    padding: 8px 12px;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.35;
+    color: #000000;
+    background: #ffffff;
+    border: 2px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+}
+
+.nhom input.loi {
+    background: #fef2f2;
+    border-color: #dc2626;
+}
+
+.nhom input.ok {
+    background: #ffffff;
+    border-color: #16a34a;
+}
+
+.tb {
+    margin-top: 4px;
+    font-size: 12px;
+    line-height: 1.33;
+}
+
+.tb:empty {
+    display: none;
+}
+
+.tb.loi {
+    color: #dc2626;
+}
+
+.tb.ok {
+    color: #16a34a;
+}
+
+.the-dk button {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #ffffff;
+    background: #c2410c;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.the-dk button:hover {
+    background: #9a3412;
+}
+
+.tb-thanh-cong {
+    margin-top: 12px;
+    padding: 8px 12px;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #15803d;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 8px;
+}
+
+@media (max-width: 560px) {
+    body {
+        padding: 12px;
+    }
+
+    .the-dk {
+        padding: 18px 20px 20px;
+    }
+}
