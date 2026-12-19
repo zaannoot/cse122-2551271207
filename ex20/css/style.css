@@ -78,7 +78,9 @@ body {
   max-width: 240px;
   height: auto;
   display: block;
-  transition: filter 0.35s ease, transform 0.35s ease;
+  -webkit-mask-image: radial-gradient(circle, #000000 100%, transparent 100%);
+  mask-image: radial-gradient(circle, #000000 100%, transparent 100%);
+  transition: filter 0.35s ease, transform 0.35s ease, -webkit-mask-image 0.35s ease, mask-image 0.35s ease;
 }
 
 .chu-nghe-thuat {
@@ -177,7 +179,7 @@ body {
   filter: url(#song);
 }
 
-.fx-mask {
+.khung-anh img.fx-mask {
   -webkit-mask-image: radial-gradient(circle, #000000 52%, transparent 78%);
   mask-image: radial-gradient(circle, #000000 52%, transparent 78%);
 }
