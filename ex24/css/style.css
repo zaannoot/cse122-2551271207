@@ -185,3 +185,24 @@ h1 {
         font-size: 26px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .plan,
+    .plan-button {
+        transition: none;
+    }
+
+    .plan:hover {
+        transform: none;
+    }
+
+    .plan.hot:hover {
+        transform: translateY(-10px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) and (max-width: 768px) {
+    .plan.hot:hover {
+        transform: none;
+    }
+}
