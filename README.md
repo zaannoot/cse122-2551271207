@@ -30,6 +30,7 @@ Mở trực tiếp tệp `index.html` của bài tương ứng bằng trình duy
 - `ex20/index.html` — Bài 20: Hiệu ứng ảnh với CSS Filter
 - `ex21/index.html` — Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid
 - `ex22/index.html` — Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
+- `ex23/index.html` — Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
 
 Hoặc dùng Live Server trong VS Code: chuột phải vào `index.html` → `Open with Live Server`.
 
