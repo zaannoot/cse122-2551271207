@@ -3,7 +3,6 @@
     --text-color: #0f172a;
     --muted-color: #64748b;
     --caption-color: #ffffff;
-    --focus-color: #2563eb;
     --caption-gradient: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
     --card-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
     --card-radius: 12px;
@@ -69,14 +68,8 @@ h1 {
     transition: transform var(--motion-duration) ease;
 }
 
-.photo:hover img,
-.photo:focus-visible img {
+.photo:hover img {
     transform: scale(var(--zoom-scale));
-}
-
-.photo:focus-visible {
-    outline: 3px solid var(--focus-color);
-    outline-offset: 4px;
 }
 
 .overlay {
@@ -115,8 +108,7 @@ h1 {
         transition: none;
     }
 
-    .photo:hover img,
-    .photo:focus-visible img {
+    .photo:hover img {
         transform: none;
     }
 }
