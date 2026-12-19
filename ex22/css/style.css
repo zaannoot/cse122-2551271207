@@ -137,3 +137,18 @@ body.toi .knob {
 .status-note p {
     margin: 0;
 }
+
+/* ===== Màn hình hẹp ===== */
+@media (max-width: 480px) {
+    .thanh-dau {
+        padding-top: 20px;
+    }
+
+    .thanh-dau h1 {
+        font-size: 22px;
+    }
+
+    .card {
+        padding: 14px 16px;
+    }
+}
