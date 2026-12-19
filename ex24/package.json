@@ -1,0 +1,9 @@
+{
+  "name": "cse122-ex24-pricing-table",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Mai Thị Quyên - msv 2551271207",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
