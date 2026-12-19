@@ -72,6 +72,9 @@ ex22/
   trên desktop; `@media (max-width: 768px)` gộp về `1fr` (1 cột).
 - **Chuyển màu mượt**: `transition: background-color / color / border-color / transform
   0.3s ease` trên `body`, thẻ, tiêu đề thẻ, nút gạt và chấm tròn.
+- **Giảm chuyển động**: `@media (prefers-reduced-motion: reduce)` tắt toàn bộ
+  `transition` của nền, thẻ, tiêu đề thẻ, nút gạt, chấm tròn và dòng trạng thái khi
+  người dùng bật chế độ giảm chuyển động trong hệ điều hành.
 - **JavaScript tối giản**: một listener `click` trên nút gạt, `classList.toggle("toi")`
   và `classList.toggle("sang", !toi)`, cập nhật `aria-checked`, `aria-label` và dòng
   trạng thái; ghi nhớ bằng `localStorage` (có `try/catch` cho trình duyệt chặn lưu trữ).
