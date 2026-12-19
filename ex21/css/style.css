@@ -120,7 +120,7 @@ body {
     background: var(--content-bg);
 }
 
-.main h1 {
+.main h2 {
     margin: 0 0 11px;
     color: var(--heading-color);
     font-size: var(--heading-size);
