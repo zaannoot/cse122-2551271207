@@ -7,29 +7,31 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <div class="thanh-dau">
+    <header class="thanh-dau">
         <h1>Chế độ Tối / Sáng</h1>
         <button class="cong-gat" type="button" role="switch" aria-checked="false" aria-label="Bật chế độ tối">
             <span class="knob"></span>
         </button>
-    </div>
+    </header>
 
-    <div class="cards">
-        <div class="card">
+    <main class="cards">
+        <section class="card">
             <h2 class="card-title">Biến CSS (CSS Variables)</h2>
             <p class="card-text">Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
-        </div>
-        <div class="card">
+        </section>
+        <section class="card">
             <h2 class="card-title">Chuyển đổi bằng JavaScript</h2>
             <p class="card-text">Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
-        </div>
-        <div class="card">
+        </section>
+        <section class="card">
             <h2 class="card-title">Chuyển màu mượt</h2>
             <p class="card-text">Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
-        </div>
-    </div>
+        </section>
+    </main>
 
-    <p class="status-note" id="theme-status">Đây là giao diện ở chế độ SÁNG (đang tắt).</p>
+    <footer class="status-note">
+        <p id="theme-status">Đây là giao diện ở chế độ SÁNG (đang tắt).</p>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>
