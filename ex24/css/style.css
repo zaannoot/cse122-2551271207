@@ -139,3 +139,32 @@ h1 {
     box-shadow: var(--featured-shadow);
     transform: translateY(-10px);
 }
+
+.plan {
+    transition: transform var(--motion-duration) ease, box-shadow var(--motion-duration) ease;
+}
+
+.plan:hover {
+    transform: translateY(-6px);
+}
+
+.plan.hot:hover {
+    transform: translateY(-14px);
+}
+
+.plan-button {
+    transition: background-color var(--motion-duration) ease;
+}
+
+.plan-button:hover {
+    background: var(--button-hover-background);
+}
+
+.primary:hover {
+    background: var(--accent-hover-color);
+}
+
+.plan-button:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 4px;
+}
