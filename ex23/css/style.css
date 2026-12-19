@@ -1,0 +1,46 @@
+:root {
+    --page-background: #f8fafc;
+    --text-color: #0f172a;
+    --muted-color: #64748b;
+    --caption-color: #ffffff;
+    --focus-color: #2563eb;
+    --caption-gradient: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    --card-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+    --card-radius: 12px;
+    --image-height: 180px;
+    --gallery-gap: 16px;
+    --zoom-scale: 1.12;
+    --motion-duration: 0.35s;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--page-background);
+    color: var(--text-color);
+}
+
+.page-header {
+    margin-bottom: 26px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    line-height: 1.2;
+}
+
+.page-header p {
+    margin: 0;
+    color: var(--muted-color);
+    font-size: 14px;
+    line-height: 1.4;
+}
