@@ -7,6 +7,7 @@
     --menu-text: #ffffff;
     --menu-separator: rgba(255, 255, 255, 0.2);
     --menu-hover: rgba(255, 255, 255, 0.14);
+    --menu-active: rgba(255, 255, 255, 0.24);
     --focus-ring: #ffd54f;
     --page-bg: #ffffff;
     --content-bg: #ffffff;
@@ -107,6 +108,11 @@ body {
 
 .menu a:hover {
     background-color: var(--menu-hover);
+}
+
+.menu a.is-active {
+    background-color: var(--menu-active);
+    box-shadow: inset 3px 0 0 var(--focus-ring);
 }
 
 .menu a:focus-visible {
