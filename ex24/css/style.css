@@ -103,7 +103,7 @@ h1 {
 
 .price strong {
     color: var(--heading-color);
-    font-size: 36px;
+    font-size: 40px;
 }
 
 .features {
@@ -117,7 +117,7 @@ h1 {
 
 .plan-button {
     width: 100%;
-    min-height: 44px;
+    min-height: 42px;
     padding: 11px 16px;
     border: 0;
     border-radius: var(--button-radius);
