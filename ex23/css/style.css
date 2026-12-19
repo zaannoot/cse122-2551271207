@@ -109,3 +109,14 @@ h1 {
         grid-template-columns: 1fr;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .photo img {
+        transition: none;
+    }
+
+    .photo:hover img,
+    .photo:focus-visible img {
+        transform: none;
+    }
+}
