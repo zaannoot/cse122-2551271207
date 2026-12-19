@@ -36,16 +36,14 @@ body {
   height: 0;
 }
 
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  padding: 0;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
+.tieu-de {
+  font-size: 21px;
+  line-height: 1.3;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text);
+  letter-spacing: 0.2px;
+  text-wrap: balance;
 }
 
 .container {
@@ -202,6 +200,10 @@ body {
 
   .khung-anh {
     padding: 16px;
+  }
+
+  .tieu-de {
+    font-size: 18px;
   }
 
   .chu-nghe-thuat {
