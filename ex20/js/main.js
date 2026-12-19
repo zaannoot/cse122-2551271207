@@ -1,15 +1,18 @@
-const buttons = document.querySelectorAll(".thanh-nut .btn");
+const buttons = [...document.querySelectorAll(".thanh-nut .btn")];
 const targetImg = document.getElementById("anh-hieu-ung");
+let currentEffect = targetImg.classList[0] || "fx-gray";
+
+const setPressed = (btn, pressed) => {
+  btn.classList.toggle("active", pressed);
+  btn.setAttribute("aria-pressed", String(pressed));
+};
+
+const applyEffect = (fx) => {
+  targetImg.classList.replace(currentEffect, fx);
+  currentEffect = fx;
+  buttons.forEach((btn) => setPressed(btn, btn.dataset.fx === fx));
+};
 
 buttons.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    buttons.forEach((b) => {
-      b.classList.remove("active");
-      b.setAttribute("aria-pressed", "false");
-      targetImg.classList.remove(b.dataset.fx);
-    });
-    btn.classList.add("active");
-    btn.setAttribute("aria-pressed", "true");
-    targetImg.classList.add(btn.dataset.fx);
-  });
+  btn.addEventListener("click", () => applyEffect(btn.dataset.fx));
 });
