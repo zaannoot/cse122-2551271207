@@ -66,6 +66,11 @@ h1 {
     width: 100%;
     height: var(--image-height);
     object-fit: cover;
+    transition: transform var(--motion-duration) ease;
+}
+
+.photo:hover img {
+    transform: scale(var(--zoom-scale));
 }
 
 .overlay {
