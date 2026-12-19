@@ -7,6 +7,7 @@
     --nhan: #2563eb;
     --gat-tat: #cbd5e1;
     --phu: #64748b;
+    --cham: #ffffff;
     --radius: 12px;
     --chuyen: 0.3s ease;
 }
@@ -81,7 +82,7 @@ body {
     width: 24px;
     height: 24px;
     border-radius: 50%;
-    background: #ffffff;
+    background: var(--cham);
     box-shadow: 0 1px 3px rgba(15, 23, 42, 0.35);
     transition: transform var(--chuyen);
 }
