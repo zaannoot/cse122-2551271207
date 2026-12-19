@@ -114,3 +114,28 @@ h1 {
     font-size: 14px;
     line-height: 2;
 }
+
+.plan-button {
+    width: 100%;
+    min-height: 44px;
+    padding: 11px 16px;
+    border: 0;
+    border-radius: var(--button-radius);
+    background: var(--button-background);
+    color: var(--text-color);
+    font: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.primary {
+    background: var(--accent-color);
+    color: var(--on-accent-color);
+}
+
+.plan.hot {
+    border: 2px solid var(--accent-color);
+    box-shadow: var(--featured-shadow);
+    transform: translateY(-10px);
+}
