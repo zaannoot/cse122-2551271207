@@ -34,7 +34,7 @@ Hoặc dùng Live Server trong VS Code: chuột phải vào `index.html` → `Op
 ## Cấu trúc thư mục
 
 ```
-cse122-2551271189/
+cse122-2551271207/
 ├── ex01/ ... ex24/     # mỗi bài tập một thư mục
 │   ├── index.html      # trang chính của bài
 │   ├── css/style.css   # toàn bộ CSS của bài
