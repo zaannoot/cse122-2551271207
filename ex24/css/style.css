@@ -53,3 +53,21 @@ h1 {
     font-size: 15px;
     line-height: 1.4;
 }
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--grid-gap);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.plan {
+    min-width: 0;
+    padding: 26px 22px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--card-radius);
+    background: var(--surface-color);
+    box-shadow: var(--card-shadow);
+    text-align: center;
+}
