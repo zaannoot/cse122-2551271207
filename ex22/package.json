@@ -1,0 +1,10 @@
+{
+  "name": "cse122-ex22-sang-toi-css-variables",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS",
+  "author": "Mai Thị Quyên - msv 2551271207",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
