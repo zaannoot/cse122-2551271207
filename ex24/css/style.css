@@ -1,0 +1,55 @@
+:root {
+    --page-background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    --surface-color: #ffffff;
+    --heading-color: #1e293b;
+    --text-color: #334155;
+    --muted-color: #64748b;
+    --border-color: #e2e8f0;
+    --accent-color: #4f46e5;
+    --accent-hover-color: #4338ca;
+    --badge-background: #eef2ff;
+    --badge-color: #4338ca;
+    --button-background: #f1f5f9;
+    --button-hover-background: #e2e8f0;
+    --on-accent-color: #ffffff;
+    --card-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+    --featured-shadow: 0 18px 36px rgba(79, 70, 229, 0.22);
+    --card-radius: 14px;
+    --button-radius: 8px;
+    --grid-gap: 20px;
+    --motion-duration: 0.25s;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 32px 16px 36px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-color);
+    background: var(--page-background);
+}
+
+.page-header {
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 6px;
+    color: var(--heading-color);
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+.page-header p {
+    margin: 0;
+    color: var(--muted-color);
+    font-size: 15px;
+    line-height: 1.4;
+}
