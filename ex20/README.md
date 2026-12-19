@@ -2,23 +2,32 @@
 
 ## Description — Mô tả
 
-Trang "Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter": ảnh hoa hồng mặc định
-`grayscale(1)` đặt trong khung nền `#1c2226` bo góc 12px, dòng chữ "Special For You"
-in nghiêng gradient vàng gold và thanh 13 nút áp hiệu ứng (Gray, Xray, Invert, FlipH,
-FlipV, Glow, Shadow, Bold Shadow, DropShadow, Blur, Wave, Mask, Alpha); nút đang chọn
-được tô `#0d6efd`.
+Trang "Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter": tiêu đề trang hiển thị rõ
+ở đầu, ảnh hoa hồng mặc định `grayscale(1)` đặt trong khung nền `#1c2226` bo góc 12px,
+dòng chữ "Special For You" in nghiêng gradient vàng gold và thanh 13 nút áp hiệu ứng
+(Gray, Xray, Invert, FlipH, FlipV, Glow, Shadow, Bold Shadow, DropShadow, Blur, Wave,
+Mask, Alpha); nút đang chọn được tô `#0d6efd`.
 
 ## Installation — Cài đặt
 
 Không cần cài đặt thêm — chỉ cần một trình duyệt hiện đại (Chrome, Edge, Firefox).
 Tải (clone) repository về máy:
 
+```bash
+git clone https://github.com/zaannoot/cse122-2551271207.git
+cd cse122-2551271207/ex20
 ```
 
 ## Usage — Cách sử dụng
 
-Mở tệp `ex20/index.html` bằng trình duyệt, hoặc dùng Live Server trong VS Code:
-chuột phải vào `index.html` → `Open with Live Server`. Bấm từng nút để đổi hiệu ứng ảnh.
+Chạy trang bằng một trong các cách sau:
+
+- Mở trực tiếp tệp `index.html` bằng trình duyệt.
+- Chạy `npm start` (dùng `npx serve .`) rồi mở địa chỉ được in ra.
+- Chạy `python -m http.server 8000` rồi mở `http://localhost:8000`.
+- Hoặc dùng Live Server trong VS Code: chuột phải vào `index.html` → `Open with Live Server`.
+
+Bấm từng nút để đổi hiệu ứng ảnh.
 
 ## Cấu trúc thư mục
 
@@ -28,6 +37,10 @@ ex20/
 ├── css/style.css
 ├── js/main.js
 ├── images/
+│   ├── demo.png
+│   ├── favicon.svg
+│   └── hoahong.gif
+├── package.json
 └── README.md
 ```
 
@@ -53,4 +66,4 @@ ex20/
 
 - MSSV: 2551271207
 - Tên: Mai Thị Quyên
-  
+- Repository: https://github.com/zaannoot/cse122-2551271207
