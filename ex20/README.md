@@ -14,8 +14,6 @@ Không cần cài đặt thêm — chỉ cần một trình duyệt hiện đạ
 Tải (clone) repository về máy:
 
 ```
-git clone https://github.com/nguyenthaongoc9876543-ship-it/cse122-2551271189.git
-```
 
 ## Usage — Cách sử dụng
 
