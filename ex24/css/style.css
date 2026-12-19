@@ -168,3 +168,20 @@ h1 {
     outline: 3px solid var(--accent-color);
     outline-offset: 4px;
 }
+
+@media (max-width: 768px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+    }
+
+    .plan.hot,
+    .plan:hover,
+    .plan.hot:hover {
+        transform: none;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
