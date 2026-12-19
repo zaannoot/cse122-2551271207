@@ -44,3 +44,26 @@ h1 {
     font-size: 14px;
     line-height: 1.4;
 }
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--gallery-gap);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.photo {
+    position: relative;
+    overflow: hidden;
+    margin: 0;
+    border-radius: var(--card-radius);
+    box-shadow: var(--card-shadow);
+}
+
+.photo img {
+    display: block;
+    width: 100%;
+    height: var(--image-height);
+    object-fit: cover;
+}
