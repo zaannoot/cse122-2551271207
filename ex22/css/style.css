@@ -1,0 +1,109 @@
+/* ===== Bảng màu chế độ Sáng (mặc định) ===== */
+:root {
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+    --gat-tat: #cbd5e1;
+    --phu: #64748b;
+    --radius: 12px;
+    --chuyen: 0.3s ease;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 16px 28px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--nen);
+    color: var(--chu);
+}
+
+/* ===== Thanh đầu trang: tiêu đề + nút gạt ===== */
+.thanh-dau {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 28px 0 0;
+}
+
+.thanh-dau h1 {
+    margin: 0;
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+.cong-gat {
+    position: relative;
+    flex-shrink: 0;
+    width: 64px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    border-radius: 16px;
+    background: var(--gat-tat);
+    cursor: pointer;
+}
+
+.knob {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.35);
+}
+
+/* ===== Ba thẻ minh hoạ ===== */
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.card {
+    padding: 16px 20px;
+    border: 1px solid var(--vien);
+    border-radius: var(--radius);
+    background: var(--the);
+}
+
+.card-title {
+    margin: 0 0 6px;
+    color: var(--nhan);
+    font-size: 18px;
+    line-height: 1.2;
+}
+
+.card-text {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.card-text code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.95em;
+}
+
+/* ===== Dòng trạng thái chế độ hiện tại ===== */
+.status-note {
+    margin-top: 16px;
+    color: var(--phu);
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.status-note p {
+    margin: 0;
+}

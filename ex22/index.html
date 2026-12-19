@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 22 – Chuyển đổi giao diện Sáng / Tối với CSS Variables &amp; JS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="thanh-dau">
+        <h1>Chế độ Tối / Sáng</h1>
+        <button class="cong-gat" type="button">
+            <span class="knob"></span>
+        </button>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h2 class="card-title">Biến CSS (CSS Variables)</h2>
+            <p class="card-text">Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
+        </div>
+        <div class="card">
+            <h2 class="card-title">Chuyển đổi bằng JavaScript</h2>
+            <p class="card-text">Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
+        </div>
+        <div class="card">
+            <h2 class="card-title">Chuyển màu mượt</h2>
+            <p class="card-text">Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
+        </div>
+    </div>
+
+    <p class="status-note" id="theme-status">Đây là giao diện ở chế độ SÁNG (đang tắt).</p>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
