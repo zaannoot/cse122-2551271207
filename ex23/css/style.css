@@ -69,8 +69,14 @@ h1 {
     transition: transform var(--motion-duration) ease;
 }
 
-.photo:hover img {
+.photo:hover img,
+.photo:focus-visible img {
     transform: scale(var(--zoom-scale));
+}
+
+.photo:focus-visible {
+    outline: 3px solid var(--focus-color);
+    outline-offset: 4px;
 }
 
 .overlay {
