@@ -3,6 +3,8 @@ const sections = menuLinks
     .map((link) => document.querySelector(link.getAttribute("href")))
     .filter(Boolean);
 
+let scrollSpyPausedUntil = 0;
+
 const setActiveLink = (id) => {
     menuLinks.forEach((link) => {
         const isActive = link.getAttribute("href") === `#${id}`;
@@ -17,21 +19,23 @@ const setActiveLink = (id) => {
 
 const updateActiveLink = () => {
     if (sections.length === 0) return;
-    const activationOffset = 120;
+    const activationOffset = 96;
     let current = sections[0];
+    let bestDistance = Infinity;
     sections.forEach((section) => {
-        if (section.getBoundingClientRect().top <= activationOffset) current = section;
+        const distance = Math.abs(section.getBoundingClientRect().top - activationOffset);
+        if (distance < bestDistance) {
+            bestDistance = distance;
+            current = section;
+        }
     });
-    const canScroll = document.documentElement.scrollHeight > window.innerHeight + 2;
-    const atPageBottom =
-        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
-    if (canScroll && atPageBottom) current = sections[sections.length - 1];
     setActiveLink(current.id);
 };
 
 menuLinks.forEach((link) => {
     link.addEventListener("click", () => {
         setActiveLink(link.getAttribute("href").slice(1));
+        scrollSpyPausedUntil = performance.now() + 800;
     });
 });
 
@@ -42,12 +46,20 @@ window.addEventListener(
         if (ticking) return;
         ticking = true;
         requestAnimationFrame(() => {
-            updateActiveLink();
+            if (performance.now() >= scrollSpyPausedUntil) updateActiveLink();
             ticking = false;
         });
     },
     { passive: true }
 );
-window.addEventListener("resize", updateActiveLink);
+window.addEventListener("resize", () => {
+    if (performance.now() >= scrollSpyPausedUntil) updateActiveLink();
+});
 
-updateActiveLink();
+const initialTarget = location.hash ? document.querySelector(location.hash) : null;
+if (initialTarget && initialTarget.classList.contains("lesson-section")) {
+    setActiveLink(initialTarget.id);
+    scrollSpyPausedUntil = performance.now() + 800;
+} else {
+    updateActiveLink();
+}
