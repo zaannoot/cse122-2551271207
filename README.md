@@ -1,0 +1,94 @@
+# cse122-2551271189 — Bài tập môn CSE122 (Lập trình Web)
+
+## Description — Mô tả
+
+Repository lưu các bài tập thực hành HTML/CSS của môn CSE122.
+Mỗi bài tập nằm trong một thư mục riêng `exNN` (`ex01`, `ex02`, ...) đúng quy chuẩn nộp bài:
+tệp chính luôn là `index.html`, CSS tách riêng trong `css/style.css`, hình ảnh đặt trong `images/`.
+
+## Installation — Cài đặt
+
+Không cần cài đặt thêm gì — chỉ cần một trình duyệt hiện đại (Chrome, Edge, Firefox).
+Tải (clone) repository về máy:
+
+```
+git clone https://github.com/nguyenthaongoc9876543-ship-it/cse122-2551271189.git
+```
+
+## Usage — Cách sử dụng
+
+Mở trực tiếp tệp `index.html` của bài tương ứng bằng trình duyệt, ví dụ:
+
+- `ex03/index.html` — Bài 03: Trang giới thiệu Vịnh Hạ Long
+- `ex04/index.html` — Bài 04: Trang giới thiệu thành phố Đà Nẵng
+- `ex05/index.html` — Bài 05: Công ty Hoa tươi Nhân Ái
+- `ex08/index.html` — Bài 08: Ai? Cái gì? Ở đâu? ...
+- `ex09/index.html` — Bài 09: Hồ sơ cá nhân trực tuyến (CV Online)
+- `ex18/index.html` — Bài 18: Bông điên điển – Món ngon mùa nước nổi
+- `ex19/index.html` — Bài 19: Mũi Né – Huyền bí và quyến rũ
+- `ex20/index.html` — Bài 20: Hiệu ứng ảnh với CSS Filter
+- `ex21/index.html` — Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid
+- `ex22/index.html` — Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
+
+Hoặc dùng Live Server trong VS Code: chuột phải vào `index.html` → `Open with Live Server`.
+
+## Cấu trúc thư mục
+
+```
+cse122-2551271189/
+├── ex01/ ... ex24/     # mỗi bài tập một thư mục
+│   ├── index.html      # trang chính của bài
+│   ├── css/style.css   # toàn bộ CSS của bài
+│   └── images/         # hình ảnh của bài
+├── README.md
+└── .gitignore
+```
+
+## Ảnh chụp giao diện
+
+### Bài 03 — Vịnh Hạ Long
+
+![Giao diện bài 03 — Vịnh Hạ Long](ex03/images/demo.png)
+
+### Bài 04 — Đà Nẵng
+
+![Giao diện bài 04 — Đà Nẵng](ex04/images/demo.png)
+
+### Bài 05 — Công ty Hoa tươi Nhân Ái
+
+![Giao diện bài 05 — Công ty Hoa tươi Nhân Ái](ex05/images/demo.png)
+
+### Bài 08 — Ai? Cái gì? Ở đâu? ...
+
+![Giao diện bài 08 — Ai? Cái gì? Ở đâu? ...](ex08/images/demo.png)
+
+### Bài 09 — Hồ sơ cá nhân trực tuyến (CV Online)
+
+![Giao diện bài 09 — Hồ sơ cá nhân trực tuyến](ex09/images/demo.png)
+
+### Bài 18 — Bông điên điển – Món ngon mùa nước nổi
+
+![Giao diện bài 18 — Bông điên điển](ex18/images/demo.png)
+
+### Bài 19 — Mũi Né – Huyền bí và quyến rũ
+
+![Giao diện bài 19 — Mũi Né](ex19/images/demo.png)
+
+### Bài 20 — Hiệu ứng ảnh với CSS Filter
+
+![Giao diện bài 20 — Phòng thí nghiệm hiệu ứng ảnh](ex20/images/demo.png)
+
+### Bài 21 — Bố cục cổng thông tin 4 vùng với CSS Grid
+
+![Giao diện bài 21 — Hệ thống bài tập Lập trình Web](ex21/images/demo.png)
+
+### Bài 22 — Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
+
+![Giao diện bài 22 — Chế độ Tối](ex22/images/demo-toi.png)
+
+![Giao diện bài 22 — Chế độ Sáng](ex22/images/demo-sang.png)
+
+## Author — Tác giả
+
+- MSSV: 2551271189
+- Môn học: CSE122 — Lập trình Web
