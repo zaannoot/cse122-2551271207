@@ -35,7 +35,7 @@ Cũng có thể mở trực tiếp `index.html`.
 - Lưới ba cột, gap 16px; hai cột khi rộng tối đa 800px và một cột khi tối đa 520px.
 - Khung ảnh bo góc 12px, đổ bóng mềm và `overflow: hidden`.
 - Ảnh cao 180px, `object-fit: cover`, khai báo kích thước gốc và alt mô tả.
-- Lớp phủ tên địa danh luôn hiện ở đáy ảnh, dùng position absolute và linear-gradient.
+- Lớp phủ tên địa danh luôn hiện ở đáy ảnh, dùng position absolute và linear-gradient từ transparent tới rgba(0, 0, 0, 0.75).
 - Hover phóng to ảnh 1.12 lần trong 0.4s; Tab tới ảnh cũng có zoom và viền focus.
 - Giảm chuyển động bằng `prefers-reduced-motion`: tắt transition và zoom.
 - Tất cả class và biến CSS dùng tiếng Anh: `gallery`, `photo`, `overlay`, `--page-background`, `--text-color`, `--muted-color`, `--caption-color`, `--focus-color`, `--caption-gradient`, `--card-shadow`, `--card-radius`, `--image-height`, `--gallery-gap`, `--zoom-scale`, `--motion-duration`.

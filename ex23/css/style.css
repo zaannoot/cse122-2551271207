@@ -4,7 +4,7 @@
     --muted-color: #64748b;
     --caption-color: #ffffff;
     --focus-color: #2563eb;
-    --caption-gradient: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    --caption-gradient: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
     --card-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
     --card-radius: 12px;
     --image-height: 180px;
