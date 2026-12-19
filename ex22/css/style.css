@@ -23,6 +23,30 @@ body.toi {
     --phu: #94a3b8;
 }
 
+/* ===== Mặc định Tối theo cài đặt hệ điều hành khi chưa có lựa chọn ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen: #0f172a;
+        --chu: #e2e8f0;
+        --the: #1e293b;
+        --vien: #334155;
+        --nhan: #60a5fa;
+        --gat-tat: #60a5fa;
+        --phu: #94a3b8;
+    }
+}
+
+/* ===== Người dùng chủ động chọn Sáng trên hệ điều hành Tối ===== */
+body.sang {
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+    --gat-tat: #cbd5e1;
+    --phu: #64748b;
+}
+
 *,
 *::before,
 *::after {
