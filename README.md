@@ -11,8 +11,10 @@ tệp chính luôn là `index.html`, CSS tách riêng trong `css/style.css`, hì
 Không cần cài đặt thêm gì — chỉ cần một trình duyệt hiện đại (Chrome, Edge, Firefox).
 Tải (clone) repository về máy:
 
+```bash
+git clone https://github.com/zaannoot/cse122-2551271207.git
+cd cse122-2551271207
 ```
-
 
 ## Usage — Cách sử dụng
 
@@ -90,4 +92,5 @@ cse122-2551271207/
 ## Author — Tác giả
 
 - MSSV: 2551271207
+- Tên: Mai Thị Quyên
 - Môn học: CSE122 — Lập trình Web
