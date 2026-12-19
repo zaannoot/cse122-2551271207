@@ -92,6 +92,18 @@ h1 {
     pointer-events: none;
 }
 
+.page-footer {
+    margin-top: 26px;
+    text-align: center;
+    color: var(--muted-color);
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.page-footer p {
+    margin: 0;
+}
+
 @media (max-width: 800px) {
     .gallery {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -109,6 +121,10 @@ h1 {
 
     .gallery {
         grid-template-columns: 1fr;
+    }
+
+    .page-footer {
+        margin-top: 20px;
     }
 }
 
