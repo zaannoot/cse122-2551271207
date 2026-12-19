@@ -163,6 +163,18 @@ body.toi .knob {
     margin: 0;
 }
 
+/* ===== Giảm chuyển động theo cài đặt hệ điều hành ===== */
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .cong-gat,
+    .knob,
+    .card,
+    .card-title,
+    .status-note {
+        transition: none;
+    }
+}
+
 /* ===== Màn hình hẹp ===== */
 @media (max-width: 768px) {
     .cards {
