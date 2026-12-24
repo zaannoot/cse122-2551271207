@@ -33,6 +33,7 @@ Mở trực tiếp tệp `index.html` của bài tương ứng bằng trình duy
 - `ex23/index.html` — Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
 - `ex24/index.html` — Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
 - `ex25/index.html` — Bài 25: Trang du lịch với Navbar & Grid (Bootstrap 6)
+- `ex26/index.html` — Bài 26: Form đăng ký CLB Lập trình Web (Bootstrap 6)
 
 Hoặc dùng Live Server trong VS Code: chuột phải vào `index.html` → `Open with Live Server`.
 
@@ -40,7 +41,7 @@ Hoặc dùng Live Server trong VS Code: chuột phải vào `index.html` → `Op
 
 ```
 cse122-2551271207/
-├── ex01/ ... ex25/     # mỗi bài tập một thư mục
+├── ex01/ ... ex26/     # mỗi bài tập một thư mục
 │   ├── index.html      # trang chính của bài
 │   ├── css/style.css   # toàn bộ CSS của bài
 │   └── images/         # hình ảnh của bài
@@ -103,6 +104,10 @@ cse122-2551271207/
 ### Bài 25 — Trang du lịch với Navbar & Grid (Bootstrap 6)
 
 ![Giao diện bài 25 — CSE.TLU Travel](ex25/images/demo.png)
+
+### Bài 26 — Form đăng ký CLB Lập trình Web (Bootstrap 6)
+
+![Giao diện bài 26 — Form đăng ký CLB Lập trình Web](ex26/images/demo.png)
 
 ## Author — Tác giả
 
