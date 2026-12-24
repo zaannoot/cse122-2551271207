@@ -31,6 +31,8 @@ Mở trực tiếp tệp `index.html` của bài tương ứng bằng trình duy
 - `ex21/index.html` — Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid
 - `ex22/index.html` — Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
 - `ex23/index.html` — Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
+- `ex24/index.html` — Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
+- `ex25/index.html` — Bài 25: Trang du lịch với Navbar & Grid (Bootstrap 6)
 
 Hoặc dùng Live Server trong VS Code: chuột phải vào `index.html` → `Open with Live Server`.
 
@@ -38,7 +40,7 @@ Hoặc dùng Live Server trong VS Code: chuột phải vào `index.html` → `Op
 
 ```
 cse122-2551271207/
-├── ex01/ ... ex24/     # mỗi bài tập một thư mục
+├── ex01/ ... ex25/     # mỗi bài tập một thư mục
 │   ├── index.html      # trang chính của bài
 │   ├── css/style.css   # toàn bộ CSS của bài
 │   └── images/         # hình ảnh của bài
@@ -89,6 +91,18 @@ cse122-2551271207/
 ![Giao diện bài 22 — Chế độ Tối](ex22/images/demo-toi.png)
 
 ![Giao diện bài 22 — Chế độ Sáng](ex22/images/demo-sang.png)
+
+### Bài 23 — Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
+
+![Giao diện bài 23 — Thư viện ảnh nghệ thuật](ex23/images/demo.png)
+
+### Bài 24 — Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
+
+![Giao diện bài 24 — Bảng giá dịch vụ](ex24/images/demo.png)
+
+### Bài 25 — Trang du lịch với Navbar & Grid (Bootstrap 6)
+
+![Giao diện bài 25 — CSE.TLU Travel](ex25/images/demo.png)
 
 ## Author — Tác giả
 
