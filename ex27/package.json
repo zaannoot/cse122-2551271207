@@ -1,0 +1,10 @@
+{
+  "name": "cse122-ex27-danh-lam-thang-canh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài 27: Trang sản phẩm du lịch với Card, Modal & Accordion (Bootstrap 6)",
+  "author": "Mai Thị Quyên - msv 2551271207",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
