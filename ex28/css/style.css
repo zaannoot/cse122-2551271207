@@ -1,8 +1,74 @@
+:root {
+    --container-max-width: 900px;
+    --slide-image-height: 360px;
+    --title-gap: 2rem;
+    --motion-duration: 0.2s;
+    --indicator-focus-ring: #ffffff;
+}
+
 .container {
     max-width: 900px;
+    max-width: var(--container-max-width);
+}
+
+.page-title {
+    margin-bottom: var(--title-gap);
 }
 
 .carousel-item img {
     height: 360px;
+    height: var(--slide-image-height);
     object-fit: cover;
+}
+
+.carousel-indicators [data-bs-target]:focus-visible {
+    outline: 3px solid var(--indicator-focus-ring);
+    outline-offset: 2px;
+}
+
+.carousel-overlay-controls .btn-icon:focus-visible {
+    outline: 3px solid var(--indicator-focus-ring);
+    outline-offset: 2px;
+}
+
+.carousel-overlay-controls .btn-icon {
+    transition: transform var(--motion-duration) ease;
+}
+
+.carousel-overlay-controls .btn-icon:hover {
+    transform: scale(1.06);
+}
+
+.nav-pills .nav-link {
+    transition: background-color var(--motion-duration) ease, color var(--motion-duration) ease;
+}
+
+@media (prefers-color-scheme: dark) {
+    .carousel-overlay {
+        --bs-carousel-indicator-bg: #ffffff;
+    }
+
+    .carousel-overlay-controls .btn-icon {
+        --bs-btn-bg: rgba(15, 23, 42, 0.55);
+        --bs-btn-color: #f8fafc;
+        --bs-btn-hover-bg: rgba(15, 23, 42, 0.75);
+        --bs-btn-hover-color: #ffffff;
+        color: #f8fafc;
+        background-color: rgba(15, 23, 42, 0.55);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .carousel-inner {
+        scroll-behavior: auto;
+    }
+
+    .carousel-overlay-controls .btn-icon,
+    .nav-pills .nav-link {
+        transition: none;
+    }
+
+    .carousel-overlay-controls .btn-icon:hover {
+        transform: none;
+    }
 }
