@@ -34,6 +34,7 @@ Mở trực tiếp tệp `index.html` của bài tương ứng bằng trình duy
 - `ex24/index.html` — Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
 - `ex25/index.html` — Bài 25: Trang du lịch với Navbar & Grid (Bootstrap 6)
 - `ex26/index.html` — Bài 26: Form đăng ký CLB Lập trình Web (Bootstrap 6)
+- `ex27/index.html` — Bài 27: Trang sản phẩm du lịch với Card, Modal & Accordion (Bootstrap 6)
 
 Hoặc dùng Live Server trong VS Code: chuột phải vào `index.html` → `Open with Live Server`.
 
@@ -41,7 +42,7 @@ Hoặc dùng Live Server trong VS Code: chuột phải vào `index.html` → `Op
 
 ```
 cse122-2551271207/
-├── ex01/ ... ex26/     # mỗi bài tập một thư mục
+├── ex01/ ... ex27/     # mỗi bài tập một thư mục
 │   ├── index.html      # trang chính của bài
 │   ├── css/style.css   # toàn bộ CSS của bài
 │   └── images/         # hình ảnh của bài
@@ -108,6 +109,12 @@ cse122-2551271207/
 ### Bài 26 — Form đăng ký CLB Lập trình Web (Bootstrap 6)
 
 ![Giao diện bài 26 — Form đăng ký CLB Lập trình Web](ex26/images/demo.png)
+
+### Bài 27 — Trang sản phẩm du lịch với Card, Modal & Accordion (Bootstrap 6)
+
+![Giao diện bài 27 — Danh lam thắng cảnh](ex27/images/demo.png)
+
+![Hộp thoại chi tiết địa danh](ex27/images/demo-dialog.png)
 
 ## Author — Tác giả
 
