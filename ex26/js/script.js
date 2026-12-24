@@ -24,3 +24,7 @@ form.addEventListener("submit", (event) => {
     const kyNang = form.querySelector('input[name="kn"]:checked').value;
     hienKetQua(`Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`);
 });
+
+form.addEventListener("reset", () => {
+    anKetQua();
+});
