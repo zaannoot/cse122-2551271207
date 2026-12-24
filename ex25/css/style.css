@@ -1,4 +1,32 @@
+:root {
+    --card-image-height: 180px;
+    --motion-duration: 0.25s;
+    --card-hover-lift: -4px;
+    --card-hover-shadow: 0 0.75rem 1.5rem rgba(15, 23, 42, 0.12);
+    --anchor-scroll-margin: 1rem;
+    --navbar-focus-ring-color: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+[id] {
+    scroll-margin-top: var(--anchor-scroll-margin);
+}
+
+.navbar {
+    --bs-focus-ring: var(--bs-focus-ring-width) solid var(--navbar-focus-ring-color);
+}
+
+.navbar-brand:focus-visible {
+    outline: var(--bs-focus-ring);
+    outline-offset: 2px;
+}
+
 .card-img-top {
     height: 180px;
+    height: var(--card-image-height);
+    width: 100%;
     object-fit: cover;
 }
