@@ -1,30 +1,34 @@
 const form = document.getElementById("frmClb");
-const ketQua = document.getElementById("ketQua");
+const resultBox = document.getElementById("ketQua");
 
-function hienKetQua(noiDung) {
-    ketQua.textContent = noiDung;
-    ketQua.classList.remove("d-none");
+function showResult(message) {
+    resultBox.textContent = message;
+    resultBox.classList.remove("d-none");
 }
 
-function anKetQua() {
-    ketQua.classList.add("d-none");
-    ketQua.textContent = "";
+function clearResult() {
+    resultBox.classList.add("d-none");
+    resultBox.textContent = "";
 }
 
 form.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!form.checkValidity()) {
         form.reportValidity();
-        anKetQua();
+        clearResult();
         return;
     }
     const hoTen = form.elements.hoTen.value.trim();
     const maSv = form.elements.maSv.value.trim();
     const lop = form.elements.lop.value;
     const kyNang = form.querySelector('input[name="kn"]:checked').value;
-    hienKetQua(`Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`);
+    showResult(`Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`);
 });
 
 form.addEventListener("reset", () => {
-    anKetQua();
+    clearResult();
+});
+
+form.addEventListener("input", () => {
+    clearResult();
 });
