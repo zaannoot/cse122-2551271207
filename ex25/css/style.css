@@ -30,3 +30,28 @@ html {
     width: 100%;
     object-fit: cover;
 }
+
+.card {
+    transition: transform var(--motion-duration) ease, box-shadow var(--motion-duration) ease;
+}
+
+.card:hover,
+.card:focus-within {
+    transform: translateY(var(--card-hover-lift));
+    box-shadow: var(--card-hover-shadow);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .card {
+        transition: none;
+    }
+
+    .card:hover,
+    .card:focus-within {
+        transform: none;
+    }
+}
