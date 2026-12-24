@@ -4,6 +4,7 @@
     --title-gap: 2rem;
     --motion-duration: 0.2s;
     --indicator-focus-ring: #ffffff;
+    --carousel-focus-ring: #0d6efd;
 }
 
 .container {
@@ -19,6 +20,15 @@
     height: 360px;
     height: var(--slide-image-height);
     object-fit: cover;
+}
+
+.carousel:has(.carousel-inner:focus-visible) {
+    outline: 3px solid var(--carousel-focus-ring);
+    outline-offset: 2px;
+}
+
+.carousel-inner:focus-visible {
+    outline: none;
 }
 
 .carousel-indicators [data-bs-target]:focus-visible {
@@ -46,6 +56,10 @@
 @media (prefers-color-scheme: dark) {
     .carousel-overlay {
         --bs-carousel-indicator-bg: #ffffff;
+    }
+
+    :root {
+        --carousel-focus-ring: #6ea8fe;
     }
 
     .carousel-overlay-controls .btn-icon {

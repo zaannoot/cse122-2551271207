@@ -81,5 +81,11 @@
             </div>
         </div>
     </main>
+    <script type="module">
+        const carousel = document.getElementById("trinh");
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            carousel.removeAttribute("data-bs-autoplay");
+        }
+    </script>
 </body>
 </html>
