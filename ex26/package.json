@@ -1,0 +1,10 @@
+{
+  "name": "cse122-ex26-dang-ky-clb",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài 26: Form đăng ký CLB Lập trình Web với Bootstrap 6",
+  "author": "Mai Thị Quyên - msv 2551271207",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
