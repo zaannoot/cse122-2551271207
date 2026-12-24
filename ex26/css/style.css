@@ -1,3 +1,50 @@
+:root {
+    --club-card-width: 720px;
+    --club-header-line-height: 1.5;
+    --motion-duration: 0.2s;
+    --button-hover-lift: -1px;
+}
+
 .club-card {
     max-width: 720px;
+    max-width: var(--club-card-width);
+}
+
+.club-card .card-header {
+    line-height: var(--club-header-line-height);
+}
+
+.club-card .btn-solid {
+    transition: transform var(--motion-duration) ease;
+}
+
+.club-card .btn-solid:hover {
+    transform: translateY(var(--button-hover-lift));
+}
+
+.club-card .btn-solid:active {
+    transform: translateY(0);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --club-border-dark: color-mix(in oklch, #ffffff 16%, transparent);
+    }
+
+    .club-card {
+        border-color: var(--club-border-dark);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .club-card .btn-solid,
+    .club-card .form-control,
+    .club-card .radio,
+    .club-card .check {
+        transition: none;
+    }
+
+    .club-card .btn-solid:hover {
+        transform: none;
+    }
 }
