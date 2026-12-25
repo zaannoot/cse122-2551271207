@@ -1,0 +1,11 @@
+:root {
+    --card-radius: 0.75rem;
+    --motion-duration: 0.2s;
+    --focus-ring-width: 3px;
+    --focus-ring-color: #0d6efd;
+    color-scheme: light dark;
+}
+
+.card {
+    border-radius: var(--card-radius);
+}
