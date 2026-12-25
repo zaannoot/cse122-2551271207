@@ -105,6 +105,10 @@
     :root {
         --focus-ring-color: #6ea8fe;
     }
+
+    .results-table thead[data-bs-theme="dark"] {
+        --bs-table-bg: #1b2027;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
