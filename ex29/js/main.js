@@ -2,12 +2,25 @@ const pagination = document.querySelector(".pagination");
 const pageLinks = [...document.querySelectorAll(".page-link[data-page]")];
 const pageStatus = document.getElementById("page-status");
 const isPageNumber = (value) => /^\d+$/.test(value);
-const totalPages = pageLinks.filter((link) => isPageNumber(link.dataset.page)).length;
+const totalPages = Math.max(...pageLinks.filter((link) => isPageNumber(link.dataset.page)).map((link) => Number(link.dataset.page)));
+const prevLink = pageLinks.find((link) => link.dataset.page === "prev");
+const nextLink = pageLinks.find((link) => link.dataset.page === "next");
 
 let currentPage = 1;
 
+const setDisabled = (link, disabled) => {
+    const item = link.closest(".page-item");
+    item.classList.toggle("disabled", disabled);
+    link.setAttribute("aria-disabled", String(disabled));
+    if (disabled) {
+        link.setAttribute("tabindex", "-1");
+    } else {
+        link.removeAttribute("tabindex");
+    }
+};
+
 const setActivePage = (page) => {
-    currentPage = page;
+    currentPage = Math.min(Math.max(page, 1), totalPages);
     pageLinks.forEach((link) => {
         if (!isPageNumber(link.dataset.page)) {
             return;
@@ -21,6 +34,8 @@ const setActivePage = (page) => {
             link.removeAttribute("aria-current");
         }
     });
+    setDisabled(prevLink, currentPage === 1);
+    setDisabled(nextLink, currentPage === totalPages);
     if (pageStatus) {
         pageStatus.textContent = `Đang xem trang ${currentPage} / ${totalPages}`;
     }
@@ -32,7 +47,17 @@ pagination.addEventListener("click", (event) => {
         return;
     }
     event.preventDefault();
-    if (isPageNumber(link.dataset.page)) {
-        setActivePage(Number(link.dataset.page));
+    if (link.getAttribute("aria-disabled") === "true") {
+        return;
+    }
+    const { page } = link.dataset;
+    if (page === "prev") {
+        setActivePage(currentPage - 1);
+    } else if (page === "next") {
+        setActivePage(currentPage + 1);
+    } else {
+        setActivePage(Number(page));
     }
 });
+
+setActivePage(currentPage);
