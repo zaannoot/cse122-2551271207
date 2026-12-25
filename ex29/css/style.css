@@ -26,3 +26,30 @@
     --bs-table-cell-padding-x: 0.75rem;
     min-width: 40rem;
 }
+
+.results-table thead th {
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+}
+
+.results-table .col-index {
+    width: 3rem;
+}
+
+.results-table tbody td {
+    white-space: nowrap;
+}
+
+.results-table .student-code,
+.results-table .score {
+    font-variant-numeric: tabular-nums;
+}
+
+.results-table .student-code {
+    letter-spacing: 0.01em;
+}
+
+.results-table .badge {
+    min-width: 4.25rem;
+}
