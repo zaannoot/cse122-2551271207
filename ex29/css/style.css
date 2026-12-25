@@ -63,6 +63,7 @@
 .page-link {
     min-width: 2.5rem;
     text-align: center;
+    transition: color var(--motion-duration) ease, background-color var(--motion-duration) ease, border-color var(--motion-duration) ease;
 }
 
 .page-link:focus-visible {
@@ -97,5 +98,21 @@
     .page-link {
         min-width: 2.25rem;
         padding-inline: 0.75rem;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --focus-ring-color: #6ea8fe;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .table-responsive {
+        scroll-behavior: auto;
+    }
+
+    .page-link {
+        transition: none;
     }
 }
