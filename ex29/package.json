@@ -1,0 +1,13 @@
+{
+  "name": "cse122-ex29-student-results-pagination",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài 29: Bảng kết quả học tập & Phân trang (Bootstrap 6)",
+  "author": "Mai Thị Quyên - msv 2551271207",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
