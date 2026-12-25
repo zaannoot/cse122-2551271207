@@ -124,7 +124,6 @@ cse122-2551271207/
 
 ![Chuyển sang tab Lịch trình](ex28/images/demo-tab.png)
 
-
 ### Bài 29 — Bảng kết quả học tập & Phân trang (Bootstrap 6)
 
 ![Giao diện bài 29 — Bảng kết quả học tập và phân trang](ex29/images/demo.png)
