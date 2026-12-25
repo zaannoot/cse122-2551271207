@@ -36,6 +36,7 @@ Mở trực tiếp tệp `index.html` của bài tương ứng bằng trình duy
 - `ex26/index.html` — Bài 26: Form đăng ký CLB Lập trình Web (Bootstrap 6)
 - `ex27/index.html` — Bài 27: Trang sản phẩm du lịch với Card, Modal & Accordion (Bootstrap 6)
 - `ex28/index.html` — Bài 28: Trình chiếu ảnh Carousel & Tabs (Bootstrap 6)
+- `ex29/index.html` — Bài 29: Bảng kết quả học tập & Phân trang (Bootstrap 6)
 
 Hoặc dùng Live Server trong VS Code: chuột phải vào `index.html` → `Open with Live Server`.
 
@@ -43,7 +44,7 @@ Hoặc dùng Live Server trong VS Code: chuột phải vào `index.html` → `Op
 
 ```
 cse122-2551271207/
-├── ex01/ ... ex28/     # mỗi bài tập một thư mục
+├── ex01/ ... ex29/     # mỗi bài tập một thư mục
 │   ├── index.html      # trang chính của bài
 │   ├── css/style.css   # toàn bộ CSS của bài
 │   └── images/         # hình ảnh của bài
@@ -122,6 +123,13 @@ cse122-2551271207/
 ![Giao diện bài 28 — Carousel và tab Giới thiệu](ex28/images/demo.png)
 
 ![Chuyển sang tab Lịch trình](ex28/images/demo-tab.png)
+
+
+### Bài 29 — Bảng kết quả học tập & Phân trang (Bootstrap 6)
+
+![Giao diện bài 29 — Bảng kết quả học tập và phân trang](ex29/images/demo.png)
+
+![Bấm trang 2 — nút Trước được bật, dòng trạng thái cập nhật](ex29/images/demo-page2.png)
 
 ## Author — Tác giả
 
